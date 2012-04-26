@@ -1,5 +1,3 @@
-### Mapping
-
 By default no mapping is required. It will be assumed that the table name will be the class name and the primary key will be 'Id' if its not specified with the attributes below.
 
 Basic mapping is done via attributes. The two most used ones are:
