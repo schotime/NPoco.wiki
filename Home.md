@@ -3,7 +3,8 @@ Welcome to the NPoco wiki! NPoco is a fork of PetaPoco with a handful of extra f
 ### Standard
 
 1. [Mapping](https://github.com/schotime/NPoco/wiki/Mapping)  
-2. [CRUD](https://github.com/schotime/NPoco/wiki/CRUD)
+2. [Query Single Object](https://github.com/schotime/NPoco/wiki/Query-Single-Object)
+2. [Query List](https://github.com/schotime/NPoco/wiki/Query-List)
 
 ### Extras
 
