@@ -2,7 +2,7 @@ Welcome to the NPoco wiki! NPoco is a fork of PetaPoco with a handful of extra f
 
 1. Query onto an existing object
 2. One-to-Many and Many-to-One query helpers
-3. Dictionary<string, object> and object[] queries for dynamic results
+3. Dictionary<<string, object>> and object[] queries for dynamic results
 4. Change tracking for updates
 5. Multiple primary key support
 6. Queries that returns Multiple Result Sets
