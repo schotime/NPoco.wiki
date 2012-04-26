@@ -1,4 +1,11 @@
-Welcome to the NPoco wiki! NPoco is a fork of PetaPoco with a handful of extra features including: 
+Welcome to the NPoco wiki! NPoco is a fork of PetaPoco with a handful of extra features.
+
+### Standard
+
+[Mapping](https://github.com/schotime/NPoco/wiki/Mapping)
+[CRUD](https://github.com/schotime/NPoco/wiki/CRUD)
+
+### Extras
 
 1. Query onto an existing object
 2. One-to-Many and Many-to-One query helpers
