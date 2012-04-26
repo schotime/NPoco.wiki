@@ -2,7 +2,7 @@ Welcome to the NPoco wiki! NPoco is a fork of PetaPoco with a handful of extra f
 
 1. Query onto an existing object
 2. One-to-Many and Many-to-One query helpers
-3. Dictionary<<string, object>> and object[] queries for dynamic results
+3. Dictionary&lt;string, object&gt; and object[] queries for dynamic results
 4. Change tracking for updates
 5. Multiple primary key support
 6. Queries that returns Multiple Result Sets
@@ -27,3 +27,7 @@ List<User> users = db.Fetch<User>("select userId, email from users");
 
 This works by mapping the column names to the property names on the ``User`` object. This is a case-insensitive match.  
 There is no mapping setup needed for this (query only) scenario. 
+
+### Further documentation
+
+Click [here](https://github.com/schotime/NPoco/wiki/Basic) for general usage.
