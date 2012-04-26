@@ -2,8 +2,8 @@ Welcome to the NPoco wiki! NPoco is a fork of PetaPoco with a handful of extra f
 
 ### Standard
 
-[Mapping](https://github.com/schotime/NPoco/wiki/Mapping)
-[CRUD](https://github.com/schotime/NPoco/wiki/CRUD)
+1. [Mapping](https://github.com/schotime/NPoco/wiki/Mapping)  
+2. [CRUD](https://github.com/schotime/NPoco/wiki/CRUD)
 
 ### Extras
 
