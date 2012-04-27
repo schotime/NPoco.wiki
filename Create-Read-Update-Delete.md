@@ -21,7 +21,7 @@ var user = db.Single(u.UserId);
 Assert.AreEqual(u.Email, user.Email);
 ```
 
-### Updating an existing record
+### Updating the record
 
 Once I have the object, I can update its properties. After calling the ``Update`` method, those changes will be persisted to the database.
 
