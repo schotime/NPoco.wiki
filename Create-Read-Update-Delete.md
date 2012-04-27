@@ -3,6 +3,7 @@ This wiki page refers to the ``User`` class found [here](https://github.com/scho
 ### Inserting a new record
 
 ```csharp
+IDatabase db = new Database("connStringName");
 User u = new User() 
 {
     Email = "name@domain.com",
@@ -43,4 +44,3 @@ or
 ```csharp
 db.Delete<User>(1);
 ```
-
