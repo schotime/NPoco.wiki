@@ -1,5 +1,21 @@
 Welcome to the NPoco wiki! NPoco is a fork of PetaPoco with a handful of extra features.
 
+### Getting Started: Your first query
+
+```csharp
+public class User 
+{
+    public int UserId { get;set; }
+    public string Email { get;set; }
+}
+
+IDatabase db = new Database("connStringName");
+List<User> users = db.Fetch<User>("select userId, email from users");
+```
+
+This works by mapping the column names to the property names on the ``User`` object. This is a case-insensitive match.  
+There is no mapping setup needed for this (query only) scenario. 
+
 ### Standard
 
 1. [Mapping](https://github.com/schotime/NPoco/wiki/Mapping)  
@@ -18,24 +34,3 @@ Welcome to the NPoco wiki! NPoco is a fork of PetaPoco with a handful of extra f
 8. Version column support
 
 Each of these features will be explained in there own page.
-
-
-### Getting Started: Your first query
-
-```csharp
-public class User 
-{
-    public int UserId { get;set; }
-    public string Email { get;set; }
-}
-
-IDatabase db = new Database("connStringName");
-List<User> users = db.Fetch<User>("select userId, email from users");
-```
-
-This works by mapping the column names to the property names on the ``User`` object. This is a case-insensitive match.  
-There is no mapping setup needed for this (query only) scenario. 
-
-### Further documentation
-
-Click [here](https://github.com/schotime/NPoco/wiki/Basic) for general usage.
