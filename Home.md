@@ -20,7 +20,7 @@ There is no mapping setup needed for this (query only) scenario.
 
 1. [Mapping](https://github.com/schotime/NPoco/wiki/Mapping)  
 2. [Query Single Object](https://github.com/schotime/NPoco/wiki/Query-Single-Object)
-3. [Create Update Delete](https://github.com/schotime/NPoco/wiki/Create-Update-Delete)
+3. [Create Read Update Delete](https://github.com/schotime/NPoco/wiki/Create-Read-Update-Delete)
 4. [Query List](https://github.com/schotime/NPoco/wiki/Query-List)
 
 ### Extras
