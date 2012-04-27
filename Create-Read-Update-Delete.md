@@ -14,6 +14,8 @@ db.Insert(u);
 
 This will insert the ``User`` object into the users table generating a new identity value. This value will be populated back into the object after the insert statement. For example, the following would be true.
 
+### Reading the new record
+
 ```csharp
 var user = db.Single(u.UserId);
 Assert.AreEqual(u.Email, user.Email);
@@ -41,5 +43,4 @@ or
 ```csharp
 db.Delete<User>(1);
 ```
-
 
