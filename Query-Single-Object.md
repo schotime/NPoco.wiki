@@ -4,6 +4,7 @@ Selecting an object from the database can be done in a few different ways.
 The easiest way to load an object from the database is by passing the primary key to the ``SingleById<T>()`` method.
 
 ```csharp
+IDatabase db = new Database("connStringName");
 User u = db.SingleById<User>(3);
 ```
 
@@ -19,4 +20,3 @@ User u = db.Single<User>("select u.* from users u where emailaddress = @0", "ema
 Both these methods have a 'OrDefault' method if you are unsure that the object will exist. If it doesn't exist and you don't use the 'OrDefault' override it will throw an exception. 
 
 There are also ``First<T>`` and ``FirstOfDefault<T>`` which will not throw an exception if more than 1 record is returned.
-
