@@ -18,7 +18,7 @@ This will insert the ``User`` object into the users table generating a new ident
 ### Reading the new record
 
 ```csharp
-var user = db.Single(u.UserId);
+var user = db.SingleById(u.UserId);
 Assert.AreEqual(u.Email, user.Email);
 ```
 
@@ -27,7 +27,7 @@ Assert.AreEqual(u.Email, user.Email);
 Once I have the object, I can update its properties. After calling the ``Update`` method, those changes will be persisted to the database.
 
 ```csharp
-var user = db.Single(1);
+var user = db.SingleById(1);
 user.Email = "new@domain.com";
 db.Update(user);
 ```
@@ -37,7 +37,7 @@ db.Update(user);
 If I decide I no longer need the record I can delete it in a very similar fashion to ``Insert`` and ``Update``. That is by passing the object to the ``Delete`` method. Just the primary key value can also be passed to the ``Delete`` method, however the generic type parameter will need to be specified.
 
 ```csharp
-var user = db.Single(1);
+var user = db.SingleById(1);
 db.Delete(user);
 ```
 or
