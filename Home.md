@@ -34,5 +34,6 @@ There is no mapping setup needed for this (query only) scenario.
 6. Queries that returns Multiple Result Sets
 7. Fluent Mappings including Conventional based mappings
 8. Version column support
+9. IDatabase interface
 
 Each of these features will be explained in there own page.
