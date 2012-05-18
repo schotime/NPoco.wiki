@@ -27,7 +27,7 @@ There is no mapping setup needed for this (query only) scenario.
 ### Extras
 
 1. Query onto an existing object
-2. One-to-Many and Many-to-One query helpers
+2. One-to-Many query helpers
 3. Dictionary&lt;string, object&gt; and object[] queries for dynamic results
 4. Change tracking for updates
 5. Multiple primary key support
