@@ -36,4 +36,4 @@ There is no mapping setup needed for this (query only) scenario.
 8. Version column support
 9. IDatabase interface
 
-Each of these features will be explained in there own page.
+Each of these features will be explained in their own page.
