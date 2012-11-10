@@ -18,22 +18,23 @@ There is no mapping setup needed for this (query only) scenario.
 
 ### Standard Features
 
-1. [Mapping](https://github.com/schotime/NPoco/wiki/Mapping)  
-2. [Query Single Object](https://github.com/schotime/NPoco/wiki/Query-Single-Object)
-3. [Create Read Update Delete](https://github.com/schotime/NPoco/wiki/Create-Read-Update-Delete)
-4. [Query List](https://github.com/schotime/NPoco/wiki/Query-List)
-5. [Paging](https://github.com/schotime/NPoco/wiki/Query-Paging)
+1.  [Mapping](https://github.com/schotime/NPoco/wiki/Mapping)  
+2.  [Query Single Object](https://github.com/schotime/NPoco/wiki/Query-Single-Object)
+3.  [Create Read Update Delete](https://github.com/schotime/NPoco/wiki/Create-Read-Update-Delete)
+4.  [Query List](https://github.com/schotime/NPoco/wiki/Query-List)
+5.  [Paging](https://github.com/schotime/NPoco/wiki/Query-Paging)
 
 ### Extras
 
-1. [Query onto an existing object](https://github.com/schotime/NPoco/wiki/Map-to-an-Existing-Object)  
-2. [One-to-Many query helpers](https://github.com/schotime/NPoco/wiki/OneToMany)
-3. Dictionary&lt;string, object&gt; and object[] queries for dynamic results
-4. Change tracking for updates
-5. Multiple primary key support
-6. Queries that returns Multiple Result Sets
-7. Fluent Mappings including Conventional based mappings
-8. Version column support
-9. IDatabase interface
+1.  [Query onto an existing object](https://github.com/schotime/NPoco/wiki/ExistingObject)  
+2.  [One-to-Many query helpers](https://github.com/schotime/NPoco/wiki/OneToMany)
+3.  [One-to-Many query helpers](https://github.com/schotime/NPoco/wiki/ManyToOne)
+4.  Dictionary&lt;string, object&gt; and object[] queries for dynamic results
+5.  Change tracking for updates
+6.  Multiple primary key support
+7.  Queries that returns Multiple Result Sets
+8.  Fluent Mappings including Conventional based mappings
+9.  Version column support
+10. IDatabase interface
 
 Each of these features will be explained in their own page.
