@@ -26,8 +26,8 @@ There is no mapping setup needed for this (query only) scenario.
 
 ### Extras
 
-1. Query onto an existing object
-2. One-to-Many query helpers
+1. [Query onto an existing object](https://github.com/schotime/NPoco/wiki/ExistingObject)  
+2. [One-to-Many query helpers](https://github.com/schotime/NPoco/wiki/OneToMany)
 3. Dictionary&lt;string, object&gt; and object[] queries for dynamic results
 4. Change tracking for updates
 5. Multiple primary key support
