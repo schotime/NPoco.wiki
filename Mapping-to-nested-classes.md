@@ -1,4 +1,4 @@
-These helpers allow you to map a query that has a one-to-many relationship to nested objects.
+These helpers allow you to map a query to an object that has nested objects.
 Given the following classes:
 
 ```csharp
