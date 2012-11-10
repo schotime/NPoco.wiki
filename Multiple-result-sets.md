@@ -1,3 +1,5 @@
+This feature enables you to map multiple queries with only one call to the database. The `FetchMultiple` method returns a `Tuple<List<T>, List<T1>>`.
+
 **Support:** This is only supported on databases which can return multiple result sets, eg. `NextResult()` on `IDataReader` is implemented. Sql Server does support this.
 
 ```csharp
