@@ -5,5 +5,7 @@ This feature enables you to map multiple queries with only one call to the datab
 ```csharp
 IDatabase db = new Database("connStringName");
 Tuple<List<User>, List<Address>> data = db.FetchMultiple<User, Address>("select * from users;select * from addresses;");
+var users = data.Item1;
+var addresses = data.Item2;
 ```
 
