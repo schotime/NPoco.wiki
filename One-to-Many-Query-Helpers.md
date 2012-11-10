@@ -1,0 +1,31 @@
+These helpers allow you to map a query that has a one-to-many relationship to nested objects.
+Given the following classes:
+
+```csharp
+    public class UserDto
+    {
+        public int UserId { get; set; }
+        public string Name { get; set; }
+        public List<CarDto> Cars { get; set; }
+    }
+
+    public class CarDto
+    {
+        public string Make { get; set; }
+        public string Color { get; set; }
+    }
+```
+and the following query:
+
+```csharp
+IDatabase db = new Database("connStringName");
+var users = db.FetchOneToMany<UserDto, CarDto>(x => x.UserId, 
+    "select u.*, c.* from Users u inner join Cars c on u.UserId = c.UserId order by u.UserId");
+```
+
+This will give you a list of `UserDto` objects and for each of these the list of `CarDto`'s will also be populated.
+
+**Note:** 
+1. The order of the columns is extremely important. It must align with the order of the generic parameters defined. In this example the query specifies `u.*` then `c*` which maps to `<UserDto, CarDto>`.
+2. If you are mapping to objects that are also used for inserting data then you will need to make sure you ignore the `List<>` property using the `[Ignore]` attribute.
+
