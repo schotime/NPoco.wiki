@@ -23,9 +23,9 @@ var users = db.FetchOneToMany<UserDto, CarDto>(x => x.UserId,
     "select u.*, c.* from Users u inner join Cars c on u.UserId = c.UserId order by u.UserId");
 ```
 
-This will give you a list of `UserDto` objects and for each of these the list of `CarDto`'s will also be populated. The first parameter to this method is a lambda expression which identifies the unique property of the first object.
+This will give you a list of `UserDto` objects and for each of these the list of `CarDto`'s will also be populated. 
 
 **Note:**   
-1. The order of the columns is extremely important. It must align with the order of the generic parameters defined. In this example the query specifies `u.*` then `c*` which maps to `<UserDto, CarDto>`.  
-2. If you are mapping to objects that are also used for inserting data then you will need to make sure you ignore the `List<>` property using the `[Ignore]` attribute.  
-
+1. The first parameter to this method is a lambda expression which identifies the unique property of the first object.
+2. The order of the columns is extremely important. It must align with the order of the generic parameters defined. In this example the query specifies `u.*` then `c*` which maps to `<UserDto, CarDto>`.  
+3. If you are mapping to objects that are also used for inserting data then you will need to make sure you ignore the `List<>` property using the `[Ignore]` attribute.  
