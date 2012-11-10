@@ -10,4 +10,4 @@ public class User
 var user = new User() { UserId = 1 };
 IDatabase db = new Database("connStringName");
 db.SingleOrDefaultInto(user, "select Email from users where userid = @0", 1);
-
+```
