@@ -29,4 +29,4 @@ This will give you a list of `UserDto` objects and for each of these the list of
 1. The first parameter to this method is a lambda expression which identifies the unique property of the first object.  
 2. The order of the columns is extremely important. It must align with the order of the generic parameters defined. In this example the query specifies `u.*` then `c*` which maps to `<UserDto, CarDto>`.  
 3. If you are mapping to objects that are also used for inserting data then you will need to make sure you ignore the `List<>` property using the `[Ignore]` attribute.  
-4. If you are using an outer join for you query and you are expecting that some of the many's will not be populated, make sure to use the second lambda in the `FetchOneToMany` call. This should return the property of the primary of the many object.
+4. If you are using an outer join for your query and you are expecting that some of the many's will not be populated, make sure to use the second lambda in the `FetchOneToMany` call. This should return the property of the primary of the many object. In the above example this might be `x => x.CarId`.
