@@ -36,5 +36,6 @@ There is no mapping setup needed for this (query only) scenario.
 8.  Fluent Mappings including Conventional based mappings
 9.  Version column support
 10. IDatabase interface
+11. Sql Templating
 
 Each of these features will be explained in their own page.
