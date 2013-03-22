@@ -32,6 +32,6 @@ The ``SkipTake<T>`` method is very similar to the ``Skip`` and ``Take`` methods 
 List<User> users = db.SkipTake<User>(10, 10, "select u.* from users u order by userid");
 ```
 
-The difference between the two methods is that ``SkipTake<T>`` returns a ``List<T>`` whereas ``Page<T>`` returns a ``Page<T>`` object, which has extra properties convenient for doing rendering a pager.
+The difference between the two methods is that ``SkipTake<T>`` returns a ``List<T>`` whereas ``Page<T>`` returns a ``Page<T>`` object, which has extra properties convenient for rendering a pager.
 
 There is also an overload of ``Fetch<T>`` which has the same parameter signature of the ``Page<T>`` method but returns a ``List<T>``.
