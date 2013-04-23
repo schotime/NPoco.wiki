@@ -8,4 +8,4 @@ or
 var users = db.Fetch<object[]>("select * from users");
 ```
 
-**Note:** From NPoco version > 1.0.3, all array types (value types eg. string[], int[], double[], DateTime[] etc) will be a valid generic parameter.
+**Note:** From NPoco version > 1.0.3, all array types (value types eg. `string[]`, `int[]`, `double[]`, `DateTime[]` etc) will be a valid generic parameter.
