@@ -34,8 +34,9 @@ There is no mapping setup needed for this (query only) scenario.
 6.  [Composite Primary Key support](https://github.com/schotime/NPoco/wiki/Composite-Primary-Keys)
 7.  [Queries that returns Multiple Result Sets](https://github.com/schotime/NPoco/wiki/Multiple-Result-Sets)
 8.  [Fluent Mappings including Conventional based mappings](https://github.com/schotime/NPoco/wiki/Fluent-Mappings-including-Conventional)
-9.  Version column support
-10. IDatabase interface
-11. Sql Templating
+9.  [Simple LINQ Queries](https://github.com/schotime/NPoco/wiki/Simple-LINQ-Queries)
+10. Version column support
+11. IDatabase interface
+12. Sql Templating
 
 Each of these features will be explained in their own page.
