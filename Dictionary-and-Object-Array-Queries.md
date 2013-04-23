@@ -1,4 +1,4 @@
-Sometimes, you don't know the columns that will be returned from a query. This is where being able to map to a `Dictionary<string,object>` or `object[]` comes in handy.
+Sometimes, you don't know the columns that will be returned from a query. This is where being able to map to a `Dictionary<string,object>`, `object[]` or T[] comes in handy.
 
 ```csharp
 var users = db.Fetch<Dictionary<string, object>>("select * from users");
