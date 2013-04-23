@@ -30,7 +30,7 @@ There is no mapping setup needed for this (query only) scenario.
 2.  [One-to-Many query helpers](https://github.com/schotime/NPoco/wiki/One-to-Many-Query-Helpers)
 3.  [Mapping to Nested Objects query helpers](https://github.com/schotime/NPoco/wiki/Mapping-to-Nested-Objects)
 4.  [Dictionary&lt;string, object&gt; and object[] queries for dynamic results](https://github.com/schotime/NPoco/wiki/Dictionary-and-Object-Array-Queries)
-5.  Change tracking for updates
+5.  [Change tracking for updates](https://github.com/schotime/NPoco/wiki/Change-Tracking-for-Updates)
 6.  [Composite Primary Key support](https://github.com/schotime/NPoco/wiki/Composite-Primary-Keys)
 7.  [Queries that returns Multiple Result Sets](https://github.com/schotime/NPoco/wiki/Multiple-Result-Sets)
 8.  [Fluent Mappings including Conventional based mappings](https://github.com/schotime/NPoco/wiki/Fluent-Mappings-including-Conventional)
