@@ -16,7 +16,7 @@ List<User> users = db.Fetch<User>("select userId, email from users");
 This works by mapping the column names to the property names on the ``User`` object. This is a case-insensitive match.  
 There is no mapping setup needed for this (query only) scenario. 
 
-Also checkout the [JabbR room](https://jabbr.net/#/rooms/NPoco)
+Also checkout the [JabbR room](https://jabbr.net/#/rooms/NPoco).
 
 ### Standard Features
 
