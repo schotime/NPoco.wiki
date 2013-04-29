@@ -11,7 +11,7 @@ var snapshot = db.StartSnapshot(user);  // Any changes after this will be record
 user.Name = "Bobby";
 user.Age = 21;
 
-db.Update(user, snapshot.UpdatedColumns());
+db.Update(user, snapshot.UpdatedColumns());  // Only the Name column will be updated
 ```
 
 Only the changes that have been made before `UpdatedColumns()` is called will be included in the change-set.
