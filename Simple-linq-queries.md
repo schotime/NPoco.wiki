@@ -21,12 +21,13 @@ The LINQ keywords that are available are:
 - GroupBy
 - Having
 
-There are also a number of string methods that can be used in the where clause. Here are a few examples:
-
+Here is how you do an `IN` clause:
 ```csharp
 var users = db.FetchBy<User>(sql => sql.Where(x => new[] {1,2,3,4}.Contains(x.UserId)));
 var users = db.FetchBy<User>(sql => sql.Where(x => x.UserId.In(new[] {1,2,3,4})));
 ```
+
+There are also a number of string methods that can be used in the where clause. Here are a few examples:
 ```csharp
 var users = db.FetchBy<User>(sql => sql.Where(x => x.Name.StartsWith("Bo")));
 var users = db.FetchBy<User>(sql => sql.Where(x => x.Name.EndsWith("ob")));
