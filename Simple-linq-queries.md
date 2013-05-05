@@ -24,6 +24,7 @@ The LINQ keywords that are available are:
 Here is how you do an `IN` clause:
 ```csharp
 var users = db.FetchBy<User>(sql => sql.Where(x => new[] {1,2,3,4}.Contains(x.UserId)));
+// or using the 'In' extension method
 var users = db.FetchBy<User>(sql => sql.Where(x => x.UserId.In(new[] {1,2,3,4})));
 ```
 
