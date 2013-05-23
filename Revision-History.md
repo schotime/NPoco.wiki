@@ -1,4 +1,4 @@
-### 2.1.21-beta
+#### 2.1.21-beta
 - Ability to map fields in addition to properties
 - Don't map public readonly fields
 - Fix bug with SqlBuilder and parameters
