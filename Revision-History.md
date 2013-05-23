@@ -1,0 +1,17 @@
+### 2.0.21-beta
+- Ability to map fields in addition to properties
+- Don't map public readonly fields
+- Fix bug with SqlBuilder and parameters
+- Make paging more generic
+
+### 2.0.18 Stable
+- Only nested objects are mapped if at least one column is not null, otherwise null object is returned
+- Fix null connection for SqlExpressions
+
+### 2.0.15 Stable
+- Allow dictionary to be passed as primary keys for composite keys
+- Add FetchBy<> and FetchWhere<> so that basic Linq queries are possible
+- DatabaseFactory is no longer static and must be set per instance of Database created.
+- Added Insert/Update/Delete hooks
+
+
