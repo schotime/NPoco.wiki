@@ -17,6 +17,7 @@ This works by mapping the column names to the property names on the ``User`` obj
 There is no mapping setup needed for this (query only) scenario. 
 
 Also checkout the [JabbR room](https://jabbr.net/#/rooms/NPoco) if you have a question.
+Here is the [revision history](https://github.com/schotime/NPoco/wiki/Revision-History).
 
 ### Standard Features
 
