@@ -1,3 +1,6 @@
+#### 2.1.22-beta
+- Fix invalid cast when destination type is nullable
+
 #### 2.1.21-beta
 - Ability to map fields in addition to properties
 - Don't map public readonly fields
@@ -13,5 +16,4 @@
 - Add FetchBy<> and FetchWhere<> so that basic Linq queries are possible
 - DatabaseFactory is no longer static and must be set per instance of Database created.
 - Added Insert/Update/Delete hooks
-
 
