@@ -1,4 +1,4 @@
-#### 2.1.23-beta
+#### 2.1.24-beta
 - Fix invalid cast when destination type is nullable
 
 #### 2.1.21-beta
