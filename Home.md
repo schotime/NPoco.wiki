@@ -9,8 +9,9 @@ public class User
     public string Email { get;set; }
 }
 
-IDatabase db = new Database("connStringName");
-List<User> users = db.Fetch<User>("select userId, email from users");
+using (IDatabase db = new Database("connStringName")) {
+    List<User> users = db.Fetch<User>("select userId, email from users");
+}
 ```
 
 This works by mapping the column names to the property names on the ``User`` object. This is a case-insensitive match.  
