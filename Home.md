@@ -9,7 +9,8 @@ public class User
     public string Email { get;set; }
 }
 
-using (IDatabase db = new Database("connStringName")) {
+using (IDatabase db = new Database("connStringName")) 
+{
     List<User> users = db.Fetch<User>("select userId, email from users");
 }
 ```
