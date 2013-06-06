@@ -15,6 +15,8 @@ using (IDatabase db = new Database("connStringName"))
 }
 ```
 
+**Note:** `Database` needs to be disposed to close the connection (think of it as your connection object).
+
 This works by mapping the column names to the property names on the ``User`` object. This is a case-insensitive match.  
 There is no mapping setup needed for this (query only) scenario. 
 
