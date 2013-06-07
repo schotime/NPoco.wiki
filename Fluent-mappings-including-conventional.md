@@ -1,4 +1,4 @@
-## Fluent Mappings
+### Fluent Mappings
 
 To a mapping for a class you can inherit from `Map<T>` where `T` is the class you are mapping for.
 
@@ -55,6 +55,7 @@ public static class MyFactory
         {
             x.UsingDatabase(() => new Database(new SqlConnection()));
             x.WithFluentConfig(fluentConfig);
+            x.WithMapper(new Mapper());
         });
     }
 }
