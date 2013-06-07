@@ -7,13 +7,13 @@ public class UserMapping : Map<User>
 {
     public UserMapping()
     {
+        PrimaryKey(x => x.UserId);
+        TableName("Users");
         Columns(x =>
         {
             x.Column(y => y.Name).Ignore();
             x.Column(y => y.Age).WithName("a_ge");
-        });
-                
-        TableName("Users");
+        });        
     }
 }
 ```
