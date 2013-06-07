@@ -53,7 +53,7 @@ public static class MyFactory
 
         DbFactory = DatabaseFactory.Config(x =>
         {
-            x.UsingDatabase(() => new Database(new SqlConnection()));
+            x.UsingDatabase(() => new Database("connString");
             x.WithFluentConfig(fluentConfig);
             x.WithMapper(new Mapper());
         });
