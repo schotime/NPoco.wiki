@@ -61,13 +61,13 @@ public static class MyFactory
 }
 ```
 
-then you can use it like so in your code.
+Then you can use it like so in your code.
 
 ```csharp
 var database = MyFactory.DbFactory.GetDatabase();
 ```
 
-if you are using a container then you could have something like
+If you are using a container then you could have something like
 
 ```csharp
 For<IDatabase>().Use(() => MyFactory.DbFactory.GetDatabase());
