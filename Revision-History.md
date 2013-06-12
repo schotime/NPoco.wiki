@@ -1,3 +1,10 @@
+### 2.1.27 Stable
+- Insert, Update and Delete methods have been made virtual
+- Conventions now use MemberInfo to support mapping to fields
+- Fix OneToMany() bug when no many results returned
+- Fix nullable enums
+- Fix when mapping to a nullable
+
 #### 2.1.24-beta
 - Fix invalid cast when destination type is nullable
 
@@ -16,4 +23,3 @@
 - Add FetchBy<> and FetchWhere<> so that basic Linq queries are possible
 - DatabaseFactory is no longer static and must be set per instance of Database created.
 - Added Insert/Update/Delete hooks
-
