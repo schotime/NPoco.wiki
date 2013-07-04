@@ -1,4 +1,4 @@
-## Manual
+### Manual
 ```csharp
 public class MyDb : Database 
 {
@@ -10,7 +10,7 @@ public class MyDb : Database
 }
 ```
 
-## MiniProfiler
+### MiniProfiler
 ```csharp
 public class MyDb : Database 
 {
@@ -22,7 +22,7 @@ public class MyDb : Database
 }
 ```
 
-## Glimpse
+### Glimpse
 ```
 Install-Package Glimpse.ADO
 Install-Package Glimpse.Mvc4 (or your mvc version)
