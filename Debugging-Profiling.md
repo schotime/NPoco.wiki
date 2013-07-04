@@ -27,3 +27,5 @@ public class MyDb : Database
 Install-Package Glimpse.ADO
 Install-Package Glimpse.Mvc4 (or your mvc version)
 ```
+
+![Glimpse Screenshot](https://f.cloud.github.com/assets/202923/404879/f29cf570-a990-11e2-8f63-6e9647a38951.png)
