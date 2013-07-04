@@ -1,3 +1,5 @@
+There are a few ways to debug/profile NPoco. They are listed below, and are commonly done by inheriting from Database and overriding a specific method. **Note:** Make sure you instantiate your new class (`MyDb` as below) when creating a Database from then on.
+
 ### Manual
 ```csharp
 public class MyDb : Database 
