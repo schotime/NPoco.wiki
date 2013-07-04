@@ -13,6 +13,7 @@ public class MyDb : Database
 ```
 
 ### MiniProfiler
+[http://miniprofiler.com/](http://miniprofiler.com/)
 ```csharp
 public class MyDb : Database 
 {
@@ -25,6 +26,7 @@ public class MyDb : Database
 ```
 
 ### Glimpse
+[http://getglimpse.com/](http://getglimpse.com/)
 ```
 Install-Package Glimpse.ADO
 Install-Package Glimpse.Mvc4 (or your mvc version)
