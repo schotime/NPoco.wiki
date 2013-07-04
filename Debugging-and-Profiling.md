@@ -27,6 +27,8 @@ public class MyDb : Database
 
 ### Glimpse
 [http://getglimpse.com/](http://getglimpse.com/)
+
+Glimpse will usually hook itself up by installing the following packages.
 ```
 Install-Package Glimpse.ADO
 Install-Package Glimpse.Mvc4 (or your mvc version)
