@@ -87,3 +87,4 @@ void Application_Error(object sender, EventArgs e)
     Response.End();
 }
 ```
+![sql on error page](http://community.mediabrowser.tv/uploads/site_1/2411/richerrorpage.png)
