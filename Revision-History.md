@@ -1,3 +1,9 @@
+### 2.1.30 Stable
+- Allow mappings to be inherited
+- Support new Oracle client (@smlynch)
+- Fix closed connection when using bulk insert (@dustinhorne)
+- Fix oracle paging (@smlynch)
+
 ### 2.1.27 Stable
 - Insert, Update and Delete methods have been made virtual
 - Conventions now use MemberInfo to support mapping to fields
