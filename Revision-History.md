@@ -1,3 +1,19 @@
+### 2.2.40 Stable
+- Handle error when nested object is null and nested nested object trying to be mapped to it
+- Change Connection closing to only leave open if explicitly opened, otherise it will be closed for every command
+- Remove ForceDateTimeToUtc from Database and moved to PocoColumn
+- Make all On* methods protected
+- Add Apache License V2
+- Enable the SqlBulk helper to support glimpse connection and transactions
+- Fix for where with empty list for in clause
+- Fix bug with UpdateWhere doing a delete
+- Fix underscore mapping and extensions
+- Updated Update expression to use converter
+- Added ability to update and delete with strong types
+- Ensure DbColumnType is set with overrides
+- Don't map to a property with only a getter
+- Fix for mapping private properties on base types
+
 ### 2.1.30 Stable
 - Allow mappings to be inherited
 - Support new Oracle client (@smlynch)
