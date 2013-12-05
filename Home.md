@@ -44,7 +44,7 @@ Here is the [revision history](https://github.com/schotime/NPoco/wiki/Revision-H
 9.  [Simple LINQ Queries](https://github.com/schotime/NPoco/wiki/Simple-LINQ-Queries) v2+
 10. Version column support
 11. IDatabase interface
-12. Sql Templating
+12. [Sql Templating](https://github.com/schotime/NPoco/wiki/Sql-Templating)
 13. [Debugging/Profiling](https://github.com/schotime/NPoco/wiki/Debugging-and-Profiling) (MiniProfiler/Glimpse)
 
 Each of these features will be explained in their own page.
