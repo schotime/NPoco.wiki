@@ -3,11 +3,11 @@ You can use the SqlBuilder to build queries up with conditional wheres, columns,
 ```csharp
 var sqlBuilder = new SqlBuilder();
 var template = sqlBuilder.AddTemplate("select * from users where age > @0 and /**where**/", 10);
-
-// Here you can specify one of `Where`, `Select`, `Join`, `LeftJoin`, `OrderBy`, `OrderByCols`, `GroupBy` and `Having`
-// The corresponding sql tokens are specified below.
-
-           /// Adds a filter. The Where keyword still needs to be specified. Uses /**where**/
+```
+Here you can specify one of `Where`, `Select`, `Join`, `LeftJoin`, `OrderBy`, `OrderByCols`, `GroupBy` and `Having`
+The corresponding sql tokens are specified below.
+```csharp
+    /// Adds a filter. The Where keyword still needs to be specified. Uses /**where**/
     public SqlBuilder Where(string sql, params object[] parameters)
 
     /// Replaces the Select columns. Uses /**select**/
@@ -30,8 +30,9 @@ var template = sqlBuilder.AddTemplate("select * from users where age > @0 and /*
 
     /// Adds a Having clause. Uses /**having**/
     public SqlBuilder Having(string sql, params object[] parameters)
-
-// The statements can be chained and the parameters start from 0 for each new statement.
+```
+The statements can be chained and the parameters start from 0 for each new statement.
+```csharp
 sqlBuilder
     .Where("height >= @0", 176)
     .Where("weight > @0 and weight < @1", 30, 60);
