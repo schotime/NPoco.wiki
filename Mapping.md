@@ -33,3 +33,5 @@ public class User
     public int Temp { get;set; }
 }
 ```
+
+If you don't like attribute based mapping, the take a look at [fluent / convention based mapping](https://github.com/schotime/NPoco/wiki/Fluent-Mappings-including-Conventional)
