@@ -14,7 +14,7 @@ This is used if the column name does not match the property name.
 4. ``[Ignore]``
 This property will be ignored and cannot be mapped to.
 
-5. ``[Result]``
+5. ``[ResultColumn]``
 Properties marked with the Result column can be mapped into, however there properties will not be included in inserts or updates. Note: These columns will need to be explicitly specified in the SQL. It will not be included in the auto generated SQL.
 
 
