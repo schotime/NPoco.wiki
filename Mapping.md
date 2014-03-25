@@ -27,7 +27,7 @@ public class User
     public int UserId { get;set; }
     [Column("emailAddress")]
     public string Email { get;set; }
-    [Result]
+    [ResultColumn]
     public string ExtraInfo { get;set; }
     [Ignore]
     public int Temp { get;set; }
