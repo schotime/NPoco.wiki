@@ -1,3 +1,42 @@
+### 2.4.69 Stable
+- Add shortcut database method to update snapshotted pocos
+- Fix FormatCommand with Null values
+- Fix for issue #106
+- Make SqlBulkCopyOptions available to BulkInsert helper
+- Snapshotter supports private fields
+- Add support for custom mapper in SqlBulkInsert
+- Make dynamic queries use PocoExpando which is case insensitive
+- Fix paging regex and include Version column on pococolumn
+- Snapshot update columns with private setter
+- Add Alias and Computed Attributes
+- Remove the need to have property on Poco with AutoJoin
+- Fix inherited type properties to emit the correct SQL
+- Fix paging for non Sql Server and Oracle
+- Optimize Exists to use count(*)
+- Fix Paged queries in Postgres and add TableInfo to PocoColumn
+- Fix OrderBy Descending
+- Create Tests for Linq Provider
+- Support self referencing joins to one level
+- Add alias on TableInfo
+- Cleanup building of sql
+- Initial work on aliases
+- Fix Enum parameters for columns stored as strings
+- Add "returning" primary key
+- Add Firebird database type
+- Add multi-poco paging to interface
+- Add multi-poco paging support
+- Allow ColumnInfo to store Ignored columns
+- Allow HasValue for nullable type in Where query
+- Allow private constructor with snapshotter
+- Allow SqlBuilder to make token replacement mandatory
+- Make Transaction inherit from an interface
+- Make In take an IEnumerable<T>
+- Add exception when mapping to poco with no parameterless constructor
+- Fix for DbType.Time not working for SqlServer
+- Fix Guid parameters
+- Fix provider name for SQLite
+- Allow sql expressions to be a bit more complex
+
 ### 2.2.40 Stable
 - Handle error when nested object is null and nested nested object trying to be mapped to it
 - Change Connection closing to only leave open if explicitly opened, otherise it will be closed for every command
