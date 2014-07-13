@@ -1,3 +1,7 @@
+### 2.4.71 Stable
+- Make CreateCommand public (#116)
+- Fix nullable enums in LINQ queries (#115)
+
 ### 2.4.69 Stable
 - Add shortcut database method to update snapshotted pocos
 - Fix FormatCommand with Null values
