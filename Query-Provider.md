@@ -1,4 +1,3 @@
-### Query Provider
 Doco coming soon
 
 ### Query<T>
