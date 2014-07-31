@@ -1,7 +1,8 @@
-##Query Provider - Coming soon.
+### Query Provider
+Doco coming soon
 
-###Query<T>
+### Query<T>
 
-###UpdateMany<T>
+### UpdateMany<T>
 
-###DeleteMany<T>
+### DeleteMany<T>
