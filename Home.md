@@ -42,9 +42,10 @@ Here is the [revision history](https://github.com/schotime/NPoco/wiki/Revision-H
 7.  [Queries that returns Multiple Result Sets](https://github.com/schotime/NPoco/wiki/Multiple-Result-Sets)
 8.  [Fluent Mappings including Conventional based mappings](https://github.com/schotime/NPoco/wiki/Fluent-Mappings-including-Conventional)
 9.  [Simple LINQ Queries](https://github.com/schotime/NPoco/wiki/Simple-LINQ-Queries) v2+
-10. Version column support
-11. IDatabase interface
-12. [Sql Templating](https://github.com/schotime/NPoco/wiki/Sql-Templating)
-13. [Debugging/Profiling](https://github.com/schotime/NPoco/wiki/Debugging-and-Profiling) (MiniProfiler/Glimpse)
+10. [Query Provider](https://github.com/schotime/NPoco/wiki/Query-Provider)
+11. Version column support
+12. IDatabase interface
+13. [Sql Templating](https://github.com/schotime/NPoco/wiki/Sql-Templating)
+14. [Debugging/Profiling](https://github.com/schotime/NPoco/wiki/Debugging-and-Profiling) (MiniProfiler/Glimpse)
 
 Each of these features will be explained in their own page.
