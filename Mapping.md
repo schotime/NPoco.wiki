@@ -1,6 +1,6 @@
 By default no mapping is required. It will be assumed that the table name will be the class name and the primary key will be 'Id' if its not specified with the attributes below.
 
-Basic mapping is done via attributes. The two most used ones are:
+Basic mapping is done via attributes. The most used ones are:
 
 1. ``[TableName]``
 This takes a "name" parameter which indicates the table for which the Poco class will be mapped to.
