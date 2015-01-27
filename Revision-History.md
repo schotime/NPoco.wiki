@@ -1,3 +1,17 @@
+### 2.6.88 Stable
+- Fix issue with UpdateMany not finding the set columns
+- Allow SqlParameters to be used in SqlBulkCopy
+- Numerous LINQ fixes (!Contains, !x.Name.StartsWith, Substring, Projections, Constant Boolean Expressions)
+
+### 2.5.77 Stable
+- Add Firebird support
+- Improve memory usage performance (@Shandem)
+- Set MySql default transaction isolation level to IsolationLevel.RepeatableRead
+
+### 2.4.72 Stable
+- Move check for dynamic object to top of IsNew method
+- Run mapper through primary key columns
+
 ### 2.4.71 Stable
 - Make CreateCommand public (#116)
 - Fix nullable enums in LINQ queries (#115)
