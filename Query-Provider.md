@@ -3,6 +3,7 @@ Doco coming soon
 ### Query<T>
 
 ### UpdateMany<T>
+Update all of type `T` using a `Where` if necessary
 ```csharp
 var list = new[] {1, 2, 3, 4};
 
@@ -18,6 +19,7 @@ db.UpdateMany<User>()
 ```
 
 ### DeleteMany<T>
+Delete all of type `T` using a `Where` if necessary
 ```csharp
 var list = new[] {1, 2, 3, 4};
 
