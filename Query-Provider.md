@@ -7,7 +7,7 @@ var users = db.Query<User>()
    .Limit(20, 40)
    .ToList();
 ```
-**Note:** The query will only be run when ToList(), ToEnumerable(), or any of the scalar methods that return 1 value are called
+**Note:** The query will only be run when ToList(), ToEnumerable(), or any of the scalar methods that return 1 value are called (eg. `Single`, `Count` etc.)
 ### UpdateMany\<T\>
 Update all of type `T` using a `Where` if necessary
 ```csharp
