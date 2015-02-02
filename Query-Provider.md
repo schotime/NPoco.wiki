@@ -1,8 +1,14 @@
-Doco coming soon
-
-### Query<T>
-
-### UpdateMany<T>
+### Query\<T\>
+Find all the users with a `UserId` greater than 50, order it by `Name` and only return 20 records offset by 40 (eg. page 3)
+```csharp
+var users = db.Query<User>()
+   .Where(x => x.UserId > 50)
+   .OrderBy(x => x.Name)
+   .Limit(20, 40)
+   .ToList();
+```
+**Note:** The query will only be run if ToList(), ToEnumerable(), or any of the scalar methods that return 1 value
+### UpdateMany\<T\>
 Update all of type `T` using a `Where` if necessary
 ```csharp
 var list = new[] {1, 2, 3, 4};
@@ -17,8 +23,8 @@ db.UpdateMany<User>()
     .OnlyFields(x => x.Name)
     .Execute(new User() {Name = "test"});
 ```
-
-### DeleteMany<T>
+**Note:** The query will only be run when `Execute` is called.
+### DeleteMany\<T\>
 Delete all of type `T` using a `Where` if necessary
 ```csharp
 var list = new[] {1, 2, 3, 4};
@@ -27,3 +33,4 @@ db.DeleteMany<User>()
     .Where(x => list.Contains(x.UserId))
     .Execute();
 ```
+**Note:** The query will only be run when `Execute` is called.
