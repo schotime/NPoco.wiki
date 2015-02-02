@@ -6,9 +6,11 @@ Doco coming soon
 ```csharp
 var list = new[] {1, 2, 3, 4};
 
-// Update only the Name field using the template User passed into Execute where the UserId in (1,2,3,4)
-// If you turn ExecuteDefaults on it won't set default properties (eg. null, or 0 for int)
-Database.UpdateMany<User>()
+// Update only the Name field using the template User passed 
+// into Execute where the UserId in (1,2,3,4)
+// If you turn ExecuteDefaults on it won't 
+// set default properties (eg. null, or 0 for int)
+db.UpdateMany<User>()
     .Where( x => x.UserId.In(list))
     //.ExcludeDefaults()
     .OnlyFields(x => x.Name)
