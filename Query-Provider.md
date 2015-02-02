@@ -21,5 +21,7 @@ db.UpdateMany<User>()
 ```csharp
 var list = new[] {1, 2, 3, 4};
 
-db.DeleteMany<User>().Where(x => list.Contains(x.UserId)).Execute();
+db.DeleteMany<User>()
+    .Where(x => list.Contains(x.UserId))
+    .Execute();
 ```
