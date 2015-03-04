@@ -1,3 +1,11 @@
+#### 2.7.91-beta
+- Add support for timestamp column
+- Add base62 encoder to pass timestamp byte[] around
+- Modify orderby RegEx to support nested subquery filters (much faster too)
+- Allow named where statements in Sql Builder (/**where(first)**/  sb.Where("first", "name = @0", "John"))
+- Remove FetchBy (use `Query<T>` now)
+- Cache config per data factory
+
 ### 2.6.88 Stable
 - Fix issue with UpdateMany not finding the set columns
 - Allow SqlParameters to be used in SqlBulkCopy
