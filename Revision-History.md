@@ -4,6 +4,7 @@
 - Modify orderby RegEx to support nested subquery filters (much faster too)
 - Allow named where statements in Sql Builder `(/**where(first)**/  sb.Where("first", "name = @0", "John"))`
 - Remove FetchBy (use `Query<T>` now)
+- Add Distinct to QueryProvider which can do a distinct projection
 - Cache config per DatabaseFactory
 
 ### 2.6.88 Stable
