@@ -7,7 +7,7 @@
 - Add Distinct to QueryProvider which can do a distinct projection
 - Cache config per DatabaseFactory
 - Fix enum parameters for in clauses
-- Allow `Dictionary<string, object>` to be passed as first parameter for dynamic parameters
+- Allow `Dictionary<string, object>` to be passed as first parameter for dynamic parameters (@andersjonsson)
 
 ### 2.6.88 Stable
 - Fix issue with UpdateMany not finding the set columns
