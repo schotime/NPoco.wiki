@@ -1,4 +1,4 @@
-#### 2.7.91-beta
+### 2.7.93 Stable
 - Add support for timestamp column
 - Add base62 encoder to pass timestamp byte[] around
 - Modify orderby RegEx to support nested subquery filters (much faster too)
@@ -6,6 +6,7 @@
 - Remove FetchBy (use `Query<T>` now)
 - Add Distinct to QueryProvider which can do a distinct projection
 - Cache config per DatabaseFactory
+- Fix enum parameters for in clauses
 
 ### 2.6.88 Stable
 - Fix issue with UpdateMany not finding the set columns
