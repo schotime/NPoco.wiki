@@ -1,5 +1,3 @@
-## Version 3
-
 Version 3 is currently being worked on and it will be making some breaking changes.
 Here is the current list of things to look forward to.
 
@@ -23,7 +21,10 @@ If you define a model with a class on it, it will be mapped in this fashion and 
 
 **Reference Types**  
 The ability to map many-to-one (foreign key) relationships
-Similar to the above however the sql generated would join to the address table. It's applied by using the `[Reference]` attribute.
+Similar to the above however the sql generated would join to the address table. It's applied by using the `[Reference]` attribute. These are supported in the LINQ provider by using the `Include(x=>x.Address)` method, otherwise they will not be fetched. There is no lazy loading.
 
 **Multiple type overloads**  
-There is no need to use the `Fetch<T1,T2>` etc overloads so these will be removed. Complex objects (classes) will be mapped to automatically based on the "__" convention. These can be nested.
+There is no need to use the `Fetch<T1,T2>` etc overloads so these will be removed. Complex objects (classes) will be mapped to automatically based on the "__" convention. These can be nested. The performance of these multimaps are greatly improved.
+
+**Async**  
+There will be async versions of all the main query methods
