@@ -28,3 +28,6 @@ There is no need to use the `Fetch<T1,T2>` etc overloads so these will be remove
 
 **Async**  
 There will be async versions of all the main query methods
+
+**Better mappers**
+Ability to register mappers and to have multiple run.
