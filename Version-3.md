@@ -8,6 +8,7 @@ The ability to map multiple columns into a class. By default this will be done u
 ```csharp
 public class User {
     public string Name {get;set;}
+    [ComplexMapping]
     public MyAddress Address {get;set;}
 }
 
