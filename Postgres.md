@@ -1,10 +1,11 @@
 To create a `Database` instance targeting Postgres use
-```new Database("host=localhost;user id=postgres;password=password;database=mydb",
+``` csharp
+new Database("host=localhost;user id=postgres;password=password;database=mydb",
                             DatabaseType.PostgreSQL)```
 
 You need to install npgsql2.x (from nuget or manually) and add the following your app.config/web.config.
 
-```
+``` xml
 <system.data>
     <DbProviderFactories>
       <add name="Npgsql Data Provider"
