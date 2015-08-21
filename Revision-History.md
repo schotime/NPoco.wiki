@@ -1,3 +1,22 @@
+### 2.10.9 Stable
+- Paging Regex supports more cases
+- Fix snapshotter bug with nested objects
+- SingleById should ignore EnableAutoSelect setting
+- EnumMapper now throws a useful exception to indicate something went wrong
+- Enums will automatically be mapped to strings if the column type is set to string `[ColumnType(typeof(string))]`
+- Add missing Version overload to fluent config builder
+- Fix `IsNew<T>` for composite keys
+
+### 2.9.103 Stable
+- Fix LINQ queries with char columns
+- SqlBuilder will put brackets around each call to Where()
+- Add FetchBy back to IDatabase
+- Set AnsiString in LINQ correctly so queries on a varchar column will use indexes
+- `Save<T>` method now takes T parameter not object
+- Add Async methods for querying, updates, inserts and deletes
+- PocoDataFactory only created once if not set manually
+- Ability to map objects in non-generic way using `IEnumerable<object> Query(Type type, ...` method
+
 ### 2.7.93 Stable
 - Add support for timestamp column
 - Add base62 encoder to pass timestamp byte[] around
