@@ -6,7 +6,7 @@ Basic mapping is done via attributes. The most used ones are:
 This takes a "name" parameter which indicates the table for which the Poco class will be mapped to.
 
 2. ``[PrimaryKey]``
-This has a "columnName" parameter which takes the column name of the primary key for the table. Multiple primary keys can be specified by separating the columns with a comma. There is also an "autoIncrement" property which is used to indicate whether the primary key column is auto incremented eg. identity column in Sql Server. By default this is true. For Oracle there is also a "sequenceName" property which will be used when inserting data with Oracle.
+This has a "columnName" parameter which takes the column name of the primary key for the table. Multiple primary keys can be specified by separating the columns with a comma. There is also an "autoIncrement" property which is used to indicate whether the primary key column is auto incremented e.g. identity column in Sql Server. By default this is true. For Oracle there is also a "sequenceName" property which will be used when inserting data with Oracle.
 
 3. ``[Column]`` 
 This is used if the column name does not match the property name. 
@@ -15,7 +15,7 @@ This is used if the column name does not match the property name.
 This property will be ignored and cannot be mapped to.
 
 5. ``[ResultColumn]``
-Properties marked with the Result column can be mapped into, however there properties will not be included in inserts or updates. Note: These columns will need to be explicitly specified in the SQL. It will not be included in the auto generated SQL.
+Properties marked with the Result column can be mapped into, however these properties will not be included in inserts or updates. Note: These columns will need to be explicitly specified in the SQL. It will not be included in the auto generated SQL.
 
 
 ### Example
