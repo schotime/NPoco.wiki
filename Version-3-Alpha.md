@@ -1,5 +1,18 @@
 ##Breaking Changes and Migrating path
 
+### Example Classes
+```csharp
+public class User {
+  public int UserId { get;set; }
+  public int Name { get;set; }
+  public Address Address { get;set; }
+}
+public class Address {
+  public int UserId { get;set; }
+  public int StreetNo { get;set; }
+  public string StreetName { get;set; }
+}
+``` 
 ### Mappers
 
 Removed the following methods as they didn't really relate mapping data from or to the database.  
@@ -15,7 +28,39 @@ The Mapper property on `Database` is now a `MapperCollection` and multiple mappe
 Currently there are overloads to `Fetch` which you can provide extra generic parameters to, that enable you to map to nested classes. In V3 this is enabled by default if a few different ways.
 
 1. By Naming convention (the double underscore "__")
+To map the `User` class defined above we can do the following.
 
+```csharp
+// Assumes address is stored on users
+db.Fetch<User>("select userid, name, streetno AS address__streetno, streetname AS address__streetname from users");
+// When its not
+db.Fetch<User>(@"select userid, name, streetno AS address__streetno, streetname AS address__streetname
+                 from users u inner join addresses a on u.userid = a.userid");
+```
+
+2. Using a null alias
+```csharp
+db.Fetch<User>(@"select u.*, null npoco_address, a.*
+                 from users u inner join addresses a on u.userid = a.userid");
+```
+
+3. Using the old convention.
+If the property is not found on the first class then check the next class. Once the class has been skipped it will not go backwards. If the property has already been mapped on a class it will assume its for the next class and skip to the next as well. The way it orders the classes is a by a depth first traversal. So the user class would be represented like so.
+  1. `User`
+  2. `Address`
+If `Address` had any properties that were classes it would be next.
+
+```csharp
+db.Fetch<User>(@"select u.*, a.*
+                 from users u inner join addresses a on u.userid = a.userid");
+```
+- This will look for the first db column userid on User. It finds it so it moves to the next column. 
+- It will then look for the db column name on User. It finds it there too so it moves to the next column.
+- It will then look for the db column userid on User. It finds it, but it has already been mapped so it moves to the next class which is Address. It finds it here, so its mapped and moves to the next db column. (**Note:** no more columns can be mapped to User now as we have mapped to a column to Address which is after User in the list)
+- It will then look for the db column streetno on Address. It finds it so it moves to the next column.
+- It will then look for the db column streetname on Address. It finds it and since there are no more columns to map, it finishes.
+
+So in case 2, the way it defines the order is explicit, where as this is not. If you fail to get the correct results using 3, then resort to 2.
 
 ##New Features
 
