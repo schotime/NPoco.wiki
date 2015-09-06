@@ -111,18 +111,12 @@ Left join by default but this can now be overridden.
 ```csharp
 public class Post : ContentBase { }
 public class Answer : ContentBase { }
-public abstract class ContentBase : IContentBase
-{
+public abstract class ContentBase {
     public string Name { get; set; }
     public string Type { get; set; }
 }
-public interface IContentBase 
-{
-    string Name { get; set; }
-}
 
-db.Mappers.RegisterFactory<ContentBase>(reader =>
-{
+db.Mappers.RegisterFactory<ContentBase>(reader => {
     var type = (string)reader["type"];
     if (type == "Post")
         return new Post();
