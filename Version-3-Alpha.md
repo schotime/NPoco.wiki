@@ -135,7 +135,7 @@ One to One references are:
 -- available for includes when writing LINQ queries  
 -- a way to have both the object and foreign key value on the object (both the `int CountryId` and `Country CountryOfBirth` can be present)  
 
-- **One-to-many (Primary Key -> Primary Keys)**  
+- **One-to-many (Primary Key -> Primary Keys/Foreign Keys)**  
 ```csharp
 [Reference(ReferenceType.Many, ColumnName = "UserId", ReferenceMemberName = "UserId")]
 public List<Permission> Permissions { get;set; }
