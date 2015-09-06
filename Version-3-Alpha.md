@@ -142,6 +142,7 @@ public List<Permission> Permissions { get;set; }
 ```
 One to Many references are:  
 -- available for 1 IncludeMany when writing LINQ queries  
+-- available to use in `db.FetchOneToMany`
 
 ### Interfaces and Abstract classes
 - You can map to interfaces and abstract classes by specifying a factory on how to create them. You will get passed the IDataReader for the current line. 
