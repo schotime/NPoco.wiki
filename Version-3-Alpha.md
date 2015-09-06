@@ -4,12 +4,18 @@ public class User {
   public int UserId { get;set; }
   public int Name { get;set; }
   public Address Address { get;set; }
+  public Country CountryOfBirth { get;set; }
 }
 
 public class Address {
   public int UserId { get;set; }
   public int StreetNo { get;set; }
   public string StreetName { get;set; }
+}
+
+public class Country {
+  public int CountryId { get;set; }
+  public string Name { get;set; }
 }
 ``` 
 Each class is represented by a table.
@@ -103,7 +109,27 @@ Left join by default but this can now be overridden.
 ### Batch Insert
 - Ability to insert data in batches. Note that this is not bulk insert. This joins insert statements together such that only one call to the database happens per batch. The default batch size is 20, however this can be configured. Not that primary keys will not be re-hydrated into the objects. Its basically fire and forget. 
 
-### Relationships (Many-to-one, one-to-one, one-to-many)
+### Relationships
+- **Many-to-one (Foreign Key -> Primary Key)**  
+```csharp
+[Reference(ReferenceType.Foreign, ColumnName = "CountryId", ReferenceMemberName = "CountryId")]
+public Country CountryOfBirth { get;set; }
+```
+Foreign references are:  
+  available for includes when writing LINQ queries.  
+  insert/update referenced primary keys when inserting  (CountryId in this case)  
+
+- **One-to-one (Primary Key -> Primary Key)**  
+```csharp
+[Reference(ReferenceType.OneToOne, ColumnName = "UserId", ReferenceMemberName = "UserId")]
+public Address Address { get;set; }
+```
+One to One references are:  
+  available for includes when writing LINQ queries  
+  a way to have both the object and foreign key value on the object (both the `int CountryId` and `Country CountryOfBirth` can be present)  
+
+- **One-to-many (Primary Key -> Primary Keys)**  
+`[Reference(ReferenceType.Many)]`
 
 ### Interfaces and Abstract classes
 - You can map to interfaces and abstract classes by specifying a factory on how to create them. You will get passed the IDataReader for the current line. 
