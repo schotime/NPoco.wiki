@@ -88,6 +88,8 @@ New overload which takes a sql string
 Another which provides a context object to retrieve aliases automatically assigned by the query  
 - UsingAlias  
 Aliases can be defined for the root object and also for the Includes
+- Include, IncludeMany
+Left join by default but this can now be overridden.
 
 ### Mapping
 - Enum to string and vica-versa by default. ColumnType just needs to be set to string via attribute or Fluent mapping.
@@ -96,6 +98,42 @@ Aliases can be defined for the root object and also for the Includes
 - Multiple mappers allowed.
 
 ### Sql generation
-- OUTPUT is used by default for sql server rather than scope_identity()
+- OUTPUT is used by default for SQL Server rather than scope_identity()
 
+### Batch Insert
+- Ability to insert data in batches. Note that this is not bulk insert. This joins insert statements together such that only one call to the database happens per batch. The default batch size is 20, however this can be configured. Not that primary keys will not be re-hydrated into the objects. Its basically fire and forget. 
 
+### Relationships (Many-to-one, one-to-one, one-to-many)
+
+### Interfaces and Abstract classes
+- You can map to interfaces and abstract classes by specifying a factory on how to create them. You will get passed the IDataReader for the current line. 
+
+```csharp
+public class Post : ContentBase { }
+public class Answer : ContentBase { }
+public abstract class ContentBase : IContentBase
+{
+    public string Name { get; set; }
+    public string Type { get; set; }
+}
+public interface IContentBase 
+{
+    string Name { get; set; }
+}
+
+db.Mappers.RegisterFactory<ContentBase>(reader =>
+{
+    var type = (string)reader["type"];
+    if (type == "Post")
+        return new Post();
+    if (type == "Answer")
+        return new Answer();
+    return null;
+});
+
+var data = db.Fetch<ContentBase>(@"
+  select 'NamePost' Name, 'Post' type
+  union
+  select 'NameAnswer' Name, 'Answer' type
+").ToList();
+```
