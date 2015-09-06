@@ -77,3 +77,25 @@ The first column in V2 would have been the row number. This is now omitted in th
 
 ##New Features
 
+### Linq Provider
+- QueryBuilder  
+Provides ability to reuse `Where`, `OrderBy` and `Limit` across queries.
+- ToDynamicList  
+Maps to List<dynamic>
+- ToArray  
+- Where  
+New overload which takes a sql string  
+Another which provides a context object to retrieve aliases automatically assigned by the query  
+- UsingAlias  
+Aliases can be defined for the root object and also for the Includes
+
+### Mapping
+- Enum to string and vica-versa by default. ColumnType just needs to be set to string via attribute or Fluent mapping.
+- Better errors for Enum to string mappings that fail.
+- Add IDbCommand parameter to `Mapper.GetParameterConverter` method
+- Multiple mappers allowed.
+
+### Sql generation
+- OUTPUT is used by default for sql server rather than scope_identity()
+
+
