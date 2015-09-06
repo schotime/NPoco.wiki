@@ -5,6 +5,7 @@ public class User {
   public int Name { get;set; }
   public Address Address { get;set; }
   public Country CountryOfBirth { get;set; }
+  public List<Permission> Permissions { get;set; }
 }
 
 public class Address {
@@ -16,6 +17,12 @@ public class Address {
 public class Country {
   public int CountryId { get;set; }
   public string Name { get;set; }
+}
+
+public class Permission {
+  public int PermissionId { get;set; }
+  public int UserId { get;set; }
+  public int Level { get;set; }
 }
 ``` 
 Each class is represented by a table.
@@ -116,8 +123,8 @@ Left join by default but this can now be overridden.
 public Country CountryOfBirth { get;set; }
 ```
 Foreign references are:  
-  available for includes when writing LINQ queries.  
-  insert/update referenced primary keys when inserting  (CountryId in this case)  
+-- available for includes when writing LINQ queries.  
+-- insert/update referenced primary keys when inserting  (CountryId in this case)  
 
 - **One-to-one (Primary Key -> Primary Key)**  
 ```csharp
@@ -125,11 +132,16 @@ Foreign references are:
 public Address Address { get;set; }
 ```
 One to One references are:  
-  available for includes when writing LINQ queries  
-  a way to have both the object and foreign key value on the object (both the `int CountryId` and `Country CountryOfBirth` can be present)  
+-- available for includes when writing LINQ queries  
+-- a way to have both the object and foreign key value on the object (both the `int CountryId` and `Country CountryOfBirth` can be present)  
 
 - **One-to-many (Primary Key -> Primary Keys)**  
-`[Reference(ReferenceType.Many)]`
+```csharp
+[Reference(ReferenceType.Many, ColumnName = "UserId", ReferenceMemberName = "UserId")]
+public List<Permission> Permissions { get;set; }
+```
+One to Many references are:  
+-- available for 1 IncludeMany when writing LINQ queries  
 
 ### Interfaces and Abstract classes
 - You can map to interfaces and abstract classes by specifying a factory on how to create them. You will get passed the IDataReader for the current line. 
