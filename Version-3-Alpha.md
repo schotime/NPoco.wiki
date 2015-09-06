@@ -1,6 +1,6 @@
 ##Breaking Changes and Migrating path
 
-### Example Classes
+### Example Classes and Tables
 ```csharp
 public class User {
   public int UserId { get;set; }
@@ -13,6 +13,9 @@ public class Address {
   public string StreetName { get;set; }
 }
 ``` 
+Each class is represented by a table.
+Each property is represented by a column in the database with the same name.
+
 ### Mappers
 
 Removed the following methods as they didn't really relate mapping data from or to the database.  
@@ -61,6 +64,13 @@ db.Fetch<User>(@"select u.*, a.*
 - It will then look for the db column streetname on Address. It finds it and since there are no more columns to map, it finishes.
 
 So in case 2, the way it defines the order is explicit, where as this is not. If you fail to get the correct results using 3, then resort to 2.
+
+### Paging column
+When paging automatic conversion of a query to a paged query happens, an extra column poco_rn is created. If you try and run a generic query like 
+```csharp
+db.Page<object[]>("select u.* from users u");
+```
+The first column in V2 would have been the row number. This is now omitted in the results and cannot be mapped to.
 
 ##New Features
 
