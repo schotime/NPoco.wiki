@@ -1,3 +1,8 @@
+### 2.10.11 Stable
+- Fix `Exists` call when using composite keys
+- Allow SQL Server to use output instead of scope_identity(). Property on SqlServerDatabaseType.
+- Fix `FetchMultiple` after mapping to weak types broke it.
+
 ### 2.10.9 Stable
 - Paging Regex supports more cases
 - Fix snapshotter bug with nested objects
