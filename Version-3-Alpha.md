@@ -5,7 +5,7 @@ public class User {
   public int Name { get;set; }
   public Address Address { get;set; }              // No DB column. Uses UserId
   public Country CountryOfBirth { get;set; }       // CountryId
-  public List<Permission> Permissions { get;set; } // No DB Colum. Users UserId
+  public List<Permission> Permissions { get;set; } // No DB column. Uses UserId
 }
 
 public class Address {
