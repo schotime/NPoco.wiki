@@ -69,9 +69,18 @@ If the property is not found on the first class then check the next class. Once 
 
 If `Address` had any properties that were classes it would be next.
 
+**IMPORTANT** 
+In V2 it was the order of the generic arguments that mattered when doing the query. They had to match with the columns.  
+In V3 it is the order of the properties (depth first). 
+
 ```csharp
+//v2
+db.Fetch<User, Address>(@"select u.*, a.*
+                 from users u inner join addresses a on u.userid = a.userid");
+//v3
 db.Fetch<User>(@"select u.*, a.*
                  from users u inner join addresses a on u.userid = a.userid");
+
 ```  
 - This will look for the first db column userid on User. It finds it so it moves to the next column. 
 - It will then look for the db column name on User. It finds it there too so it moves to the next column.
