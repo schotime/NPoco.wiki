@@ -179,3 +179,37 @@ var data = db.Fetch<ContentBase>(@"
   select 'NameAnswer' Name, 'Answer' type
 ").ToList();
 ```
+
+###Interceptors
+
+Previously there was only 'On' methods are overrideable on the Database object. In V3 we've introduced 4 interfaces which can be used kind of like filters in MVC to intercept actions. They allow you to hook into the events without subclassing `Database`.
+
+The interfaces are:
+
+```csharp
+public interface IExecutingInterceptor : IInterceptor
+{
+    void OnExecutingCommand(IDatabase database, IDbCommand cmd);
+    void OnExecutedCommand(IDatabase database, IDbCommand cmd);
+}
+
+public interface IConnectionInterceptor : IInterceptor
+{
+    IDbConnection OnConnectionOpened(IDatabase database, IDbConnection conn);
+    void OnConnectionClosing(IDatabase database, IDbConnection conn);
+}
+
+public interface IExceptionInterceptor : IInterceptor
+{
+    void OnException(IDatabase database, Exception x);
+}
+
+public interface IDataInterceptor : IInterceptor
+{
+    bool OnInserting(IDatabase database, InsertContext insertContext);
+    bool OnUpdating(IDatabase database, UpdateContext updateContext);
+    bool OnDeleting(IDatabase database, DeleteContext deleteContext);
+}
+```
+
+All you have to do is implement one of these interfaces and then register it through the DatabaseFactory using the 'UsingInterceptor' method or add it directly to the `Interceptors` list on the Database object. They will be run in the order they are registered.
