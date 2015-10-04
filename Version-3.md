@@ -212,4 +212,4 @@ public interface IDataInterceptor : IInterceptor
 }
 ```
 
-All you have to do is implement one of these interfaces and then register it through the `DatabaseFactory` using the 'UsingInterceptor' method or add it directly to the `Interceptors` list on the Database object. They will be run in the order they are registered.
+All you have to do is implement one of these interfaces and then register it through the `DatabaseFactory` using the `WithInterceptor(IInterceptor interceptor)` method or add it directly to the `Interceptors` list on the Database object. They will be run in the order they are registered.
