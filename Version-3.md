@@ -182,7 +182,7 @@ var data = db.Fetch<ContentBase>(@"
 
 ###Interceptors
 
-Previously there was only 'On' methods are overrideable on the Database object. In V3 we've introduced 4 interfaces which can be used kind of like filters in MVC to intercept actions. They allow you to hook into the events without subclassing `Database`.
+Previously there was only 'On' methods that were overrideable on the Database object. In V3 we've introduced 4 interfaces which can be used kind of like filters in MVC. They allow you to hook into the events without subclassing `Database`.
 
 The interfaces are:
 
@@ -212,4 +212,4 @@ public interface IDataInterceptor : IInterceptor
 }
 ```
 
-All you have to do is implement one of these interfaces and then register it through the DatabaseFactory using the 'UsingInterceptor' method or add it directly to the `Interceptors` list on the Database object. They will be run in the order they are registered.
+All you have to do is implement one of these interfaces and then register it through the `DatabaseFactory` using the 'UsingInterceptor' method or add it directly to the `Interceptors` list on the Database object. They will be run in the order they are registered.
