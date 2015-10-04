@@ -223,4 +223,4 @@ All you have to do is implement one of these interfaces and then register it thr
 
 ###Data
 
-There is now a Data property (`Dictionary<string, object>`) on the `Database` object which can be used to store information for the lifetime of the `Database` object. Usually 1 per request in a web scenario.
+There is now a `Data` property (`Dictionary<string, object>`) on the `Database` object which can be used to store information for the lifetime of the `Database` object. Usually 1 per request in a web scenario.
