@@ -213,3 +213,7 @@ public interface IDataInterceptor : IInterceptor
 ```
 
 All you have to do is implement one of these interfaces and then register it through the `DatabaseFactory` using the `WithInterceptor(IInterceptor interceptor)` method or add it directly to the `Interceptors` list on the Database object. They will be run in the order they are registered.
+
+###Data
+
+There is now a Data property (`Dictionary<string, object>`) on the `Database` object which can be used to store information for the lifetime of the `Database` object. Usually 1 per request in a web scenario.
