@@ -119,9 +119,6 @@ Left join by default but this can now be overridden.
 - Add IDbCommand parameter to `Mapper.GetParameterConverter` method
 - Multiple mappers allowed.
 
-### Sql generation
-- OUTPUT is used by default for SQL Server rather than scope_identity()
-
 ### Batch Insert
 - Ability to insert data in batches. Note that this is not bulk insert. This joins insert statements together such that only one call to the database happens per batch. The default batch size is 20, however this can be configured. Not that primary keys will not be re-hydrated into the objects. Its basically fire and forget. 
 
