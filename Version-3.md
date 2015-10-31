@@ -6,6 +6,7 @@ public class User {
   public Address Address { get;set; }              // No DB column. Uses UserId
   public Country CountryOfBirth { get;set; }       // CountryId
   public List<Permission> Permissions { get;set; } // No DB column. Uses UserId
+  public dynamic ExtraDetails { get;set; }
 }
 
 public class Address {
@@ -221,3 +222,12 @@ All you have to do is implement one of these interfaces and then register it thr
 ###Data
 
 There is now a `Data` property (`Dictionary<string, object>`) on the `Database` object which can be used to store information for the lifetime of the `Database` object. Usually 1 per request in a web scenario.
+
+###Dynamic Properties
+
+You can now have properties with the type `Dictionary<string, object>` or `dynamic` and these will get mapped using the "__" convention.
+
+```csharp
+var user = db.Fetch<User>("select u.*, 25 AS ExtraDetails__Age from users").First();
+Assert.Equal(user.ExtraDetails.Age, 25);
+```
