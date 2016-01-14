@@ -1,4 +1,4 @@
-The Glimpse wrapper in combination SQL server has a limitation in regards to Bulk Insert functionality. 
+The [Glimpse](http://getglimpse.com/) wrapper in combination SQL server has a limitation in regards to Bulk Insert functionality. 
 
 The `BulkInsert` class is initialized with a concrete instance of ADO.Net `SqlConnection` and `SqlTranscation`, because the functionality is SQL Server specific. 
 
