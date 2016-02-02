@@ -17,6 +17,9 @@ This property will be ignored and cannot be mapped to.
 5. ``[ResultColumn]``
 Properties marked with the Result column can be mapped into, however these properties will not be included in inserts or updates. Note: These columns will need to be explicitly specified in the SQL. It will not be included in the auto generated SQL.
 
+6. ``[ComputedColumn]``
+Properties with the Computed column attribute work the same way as the Result column attributes **however** they will be auto selected in the SQL.
+
 
 ### Example
 ```csharp
