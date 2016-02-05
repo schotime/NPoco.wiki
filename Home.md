@@ -31,6 +31,7 @@ Here is the [revision history](https://github.com/schotime/NPoco/wiki/Revision-H
 3.  [Create Read Update Delete](https://github.com/schotime/NPoco/wiki/Create-Read-Update-Delete)
 4.  [Query List](https://github.com/schotime/NPoco/wiki/Query-List)
 5.  [Paging](https://github.com/schotime/NPoco/wiki/Query-Paging)
+6.  [SQL Transaction Support](https://github.com/schotime/NPoco/wiki/SQL-Transaction-Support)
 
 ### Extras
 
