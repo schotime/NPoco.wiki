@@ -19,7 +19,13 @@ and the following query:
 
 ```csharp
 IDatabase db = new Database("connStringName");
+
+//v2
 var users = db.FetchOneToMany<UserDto, CarDto>(x => x.UserId, 
+    "select u.*, c.* from Users u inner join Cars c on u.UserId = c.UserId order by u.UserId");
+
+//v3
+var users = db.FetchOneToMany<UserDto>(x => x.Cars, 
     "select u.*, c.* from Users u inner join Cars c on u.UserId = c.UserId order by u.UserId");
 ```
 
