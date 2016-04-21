@@ -20,6 +20,11 @@ Properties marked with the Result column can be mapped into, however these prope
 6. ``[ComputedColumn]``
 Properties with the Computed column attribute work the same way as the Result column attributes however they **will** be auto selected in the SQL.
 
+7. ``[SerializedColumn]`` (**v3+ only**)
+Properties with the Serialized column attribute will serialize their data with the default serializer unless changed by implementing a `IColumnSerializer`. There is a NPoco.JsonNet library which allows you to use the `JsonNetColumnSerializer`. These are configured once by:
+```csharp 
+DatabaseFactory.ColumnSerializer = new JsonNetColumnSerializer();
+```
 
 ### Example
 ```csharp
