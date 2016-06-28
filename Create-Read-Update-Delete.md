@@ -44,3 +44,18 @@ or
 ```csharp
 db.Delete<User>(1);
 ```
+
+### Upsert the record
+
+This will insert a record if it is new or update an existing record if it already exists. Its existence is determined by its primary key.
+
+```csharp
+IDatabase db = new Database("connStringName");
+User u = new User() 
+{
+    Email = "name@domain.com",
+    LastLoggedIn = DateTime.UtcNow
+};
+
+db.Save(u);
+```
