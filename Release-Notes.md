@@ -1,3 +1,35 @@
+### 3.4.1
+- Change FastJsonColumnSerializer to render a Guid as a string by default
+- Add CommandType as a parameter to Execute and ExecuteScalar
+- Remove DbFactoryProvider overload when passing in a raw DbConnection
+- Upgrade to .net core 1.0
+- Checks if the column starts with "npoco_" case insensitive. (#298) (@imasm)
+- Fix Async support in Firebird (#297)
+
+### 3.3 
+- Add ability to insert base/abstract base class
+- Ensure value type fields can be mapped to
+- Do not include Result columns when using include in the query provider
+- Add constructor overloads to SerializedColumn attribute for column name
+- Implement SqlOfTContext (@zpqrtbnk)
+- Update to .NET Core RC2
+
+### 3.2
+- Add separate NPoco.JsonNet package and use fastJSON internally by default
+- Fix issue with using First() or FirstOrDefault() in Include statement
+- Support Npgsql 3.x with parameter names
+- Add XML comments to IDatabase
+- Add support to map to "get" only properties in c# 6
+
+### 3.1 Stable
+- Add JSON.NET internally for serialized column
+
+### 3.0 Stable
+- Breaking changes and more info listed: [Version 3](https://github.com/schotime/NPoco/wiki/Version-3)
+- Many internals rewritten
+- Initial work to support .NET Core
+- Add interceptors instead of having to use inheritance
+
 ### 2.10.11 Stable
 - Fix `Exists` call when using composite keys
 - Allow SQL Server to use output instead of scope_identity(). Property on SqlServerDatabaseType.
