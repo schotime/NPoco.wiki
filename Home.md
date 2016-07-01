@@ -22,7 +22,7 @@ There is no mapping setup needed for this (query only) scenario.
 
 Available on NuGet: [![Nuget](https://img.shields.io/nuget/v/NPoco.svg)](https://www.nuget.org/packages/NPoco/)  
 Also checkout the [JabbR room](https://jabbr.net/#/rooms/NPoco) if you have a question.
-Here is the [revision history](https://github.com/schotime/NPoco/wiki/Revision-History).
+Here is the [release notes](https://github.com/schotime/NPoco/wiki/Release-Notes).
 
 ### Standard Features
 
