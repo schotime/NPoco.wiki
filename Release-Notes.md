@@ -21,21 +21,21 @@
 - Add XML comments to IDatabase
 - Add support to map to "get" only properties in c# 6
 
-### 3.1 Stable
+### 3.1 
 - Add JSON.NET internally for serialized column
 
-### 3.0 Stable
+### 3.0 
 - Breaking changes and more info listed: [Version 3](https://github.com/schotime/NPoco/wiki/Version-3)
 - Many internals rewritten
 - Initial work to support .NET Core
 - Add interceptors instead of having to use inheritance
 
-### 2.10.11 Stable
+### 2.10.11 
 - Fix `Exists` call when using composite keys
 - Allow SQL Server to use output instead of scope_identity(). Property on SqlServerDatabaseType.
 - Fix `FetchMultiple` after mapping to weak types broke it.
 
-### 2.10.9 Stable
+### 2.10.9 
 - Paging Regex supports more cases
 - Fix snapshotter bug with nested objects
 - SingleById should ignore EnableAutoSelect setting
@@ -44,7 +44,7 @@
 - Add missing Version overload to fluent config builder
 - Fix `IsNew<T>` for composite keys
 
-### 2.9.103 Stable
+### 2.9.103 
 - Fix LINQ queries with char columns
 - SqlBuilder will put brackets around each call to Where()
 - Add FetchBy back to IDatabase
@@ -54,7 +54,7 @@
 - PocoDataFactory only created once if not set manually
 - Ability to map objects in non-generic way using `IEnumerable<object> Query(Type type, ...` method
 
-### 2.7.93 Stable
+### 2.7.93 
 - Add support for timestamp column
 - Add base62 encoder to pass timestamp byte[] around
 - Modify orderby RegEx to support nested subquery filters (much faster too)
@@ -65,25 +65,25 @@
 - Fix enum parameters for in clauses
 - Allow `Dictionary<string, object>` to be passed as first parameter for dynamic parameters (@andersjonsson)
 
-### 2.6.88 Stable
+### 2.6.88 
 - Fix issue with UpdateMany not finding the set columns
 - Allow SqlParameters to be used in SqlBulkCopy
 - Numerous LINQ fixes (!Contains, !x.Name.StartsWith, Substring, Projections, Constant Boolean Expressions)
 
-### 2.5.77 Stable
+### 2.5.77 
 - Add Firebird support
 - Improve memory usage performance (@Shandem)
 - Set MySql default transaction isolation level to IsolationLevel.RepeatableRead
 
-### 2.4.72 Stable
+### 2.4.72 
 - Move check for dynamic object to top of IsNew method
 - Run mapper through primary key columns
 
-### 2.4.71 Stable
+### 2.4.71 
 - Make CreateCommand public (#116)
 - Fix nullable enums in LINQ queries (#115)
 
-### 2.4.69 Stable
+### 2.4.69 
 - Add shortcut database method to update snapshotted pocos
 - Fix FormatCommand with Null values
 - Fix for issue #106
@@ -122,7 +122,7 @@
 - Fix provider name for SQLite
 - Allow sql expressions to be a bit more complex
 
-### 2.2.40 Stable
+### 2.2.40 
 - Handle error when nested object is null and nested nested object trying to be mapped to it
 - Change Connection closing to only leave open if explicitly opened, otherise it will be closed for every command
 - Remove ForceDateTimeToUtc from Database and moved to PocoColumn
@@ -138,13 +138,13 @@
 - Don't map to a property with only a getter
 - Fix for mapping private properties on base types
 
-### 2.1.30 Stable
+### 2.1.30 
 - Allow mappings to be inherited
 - Support new Oracle client (@smlynch)
 - Fix closed connection when using bulk insert (@dustinhorne)
 - Fix oracle paging (@smlynch)
 
-### 2.1.27 Stable
+### 2.1.27 
 - Insert, Update and Delete methods have been made virtual
 - Conventions now use MemberInfo to support mapping to fields
 - Fix OneToMany() bug when no many results returned
@@ -160,11 +160,11 @@
 - Fix bug with SqlBuilder and parameters
 - Make paging more generic
 
-### 2.0.18 Stable
+### 2.0.18 
 - Only nested objects are mapped if at least one column is not null, otherwise null object is returned
 - Fix null connection for SqlExpressions
 
-### 2.0.15 Stable
+### 2.0.15 
 - Allow dictionary to be passed as primary keys for composite keys
 - Add FetchBy<> and FetchWhere<> so that basic Linq queries are possible
 - DatabaseFactory is no longer static and must be set per instance of Database created.
