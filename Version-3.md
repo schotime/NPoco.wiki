@@ -91,6 +91,8 @@ db.Fetch<User>(@"select u.*, a.*
 
 So in case 2, the way it defines the order is explicit, where as this is not. If you fail to get the correct results using 3, then resort to 2.
 
+If you have been using the `[ResultColumn]` attribute on a property referencing a nested object (`Address` in the example above), you will additionally need the `[ComplexMapping]` attribute in v3 as well.
+
 ### Paging column
 When paging, automatic conversion of a query to a paged query happens, an extra column poco_rn is created. If you try and run a generic query like 
 ```csharp
