@@ -10,6 +10,8 @@ public class User
 }
 ```
 
+When setting a composite key, the AutoIncrement attribute will always default `false`.
+
 If you want to get one of these objects from the database using the `SingleById` group of methods then you can use an anonymous type.
 
 ```csharp
