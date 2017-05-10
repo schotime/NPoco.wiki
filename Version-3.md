@@ -29,7 +29,7 @@ public class Permission {
 Each class is represented by a table.
 Each property is represented by a column in the database with the same name.
 
-##Breaking Changes and Migrating path
+## Breaking Changes and Migrating path
 
 ### Mappers
 
@@ -100,7 +100,7 @@ db.Page<object[]>("select u.* from users u");
 ```
 The first column in V2 would have been the row number. This is now omitted in the results and cannot be mapped to.
 
-##New Features
+## New Features
 
 ### Linq Provider
 - QueryBuilder  
@@ -180,7 +180,7 @@ var data = db.Fetch<ContentBase>(@"
 ").ToList();
 ```
 
-###Interceptors
+### Interceptors
 
 Previously there was only 'On' methods that were overrideable on the Database object. In V3 we've introduced 5 interfaces which can be used kind of like filters in MVC. They allow you to hook into the events without subclassing `Database`.
 
@@ -221,11 +221,11 @@ public interface ITransactionInterceptor : IInterceptor
 
 All you have to do is implement one of these interfaces and then register it through the `DatabaseFactory` using the `WithInterceptor(IInterceptor interceptor)` method or add it directly to the `Interceptors` list on the Database object. They will be run in the order they are registered.
 
-###Data
+### Data
 
 There is now a `Data` property (`Dictionary<string, object>`) on the `Database` object which can be used to store information for the lifetime of the `Database` object. Usually 1 per request in a web scenario.
 
-###Dynamic Properties
+### Dynamic Properties
 
 You can now have properties with the type `Dictionary<string, object>` or `dynamic` and these will get mapped using the "__" convention.
 
