@@ -1,3 +1,20 @@
+### 3.6.0
+- Fix mapping to structs
+- Fix ForceToUtc on attribute mapping to be true by default
+- Add extra UpdateAsync method for fields to IDatabase interface #389
+- Add bitwise support in linq expressions. fixes #384
+- Improve handling of multiple attributes. #376
+- FluentMappingOverrides should override complex prefix. Fixes #388
+
+### 3.5.1
+- Make AddTypeMap public
+- ToListAsync with IncludeMany now fixed
+- Fix ParameterHelper to reuse parameters if they were reused in original query
+- Support the nullable HasValue when used with another binary expression
+- Rename variable reader to values on delegate
+- Fix 'in' query with ParameterHelper when list is empty
+- Mapping perf: Use GetValues once per row rather than GetValue each per field.
+
 ### 3.4.1
 - Change FastJsonColumnSerializer to render a Guid as a string by default
 - Add CommandType as a parameter to Execute and ExecuteScalar
