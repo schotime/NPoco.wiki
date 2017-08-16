@@ -1,3 +1,12 @@
+### 3.7.0
+- Add extra UpdateAsync method for fields to IDatabase interface. fixes #389
+- Add bitwise support in linq expressions. fixes #384
+- Improve handling of multiple attributes. #376
+- FluentMappingOverrides should override complex prefix. Fixes #388
+- Ensure the async helper methods are awaited. Fixes #361
+- Implement ObjectValue as a concept (wiki to come)
+- Fix parameter reuse to include IN statements. fixes #405
+
 ### 3.6.0
 - Fix mapping to structs
 - Fix ForceToUtc on attribute mapping to be true by default
