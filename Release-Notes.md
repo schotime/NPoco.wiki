@@ -1,3 +1,6 @@
+### 3.7.1
+- Fix conversion bug #407
+
 ### 3.7.0
 - Add extra UpdateAsync method for fields to IDatabase interface. fixes #389
 - Add bitwise support in linq expressions. fixes #384
