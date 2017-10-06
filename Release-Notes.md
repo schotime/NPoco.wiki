@@ -1,3 +1,10 @@
+### 3.8.0
+- Add Distinct Async #400
+- Support where statements in VB.net #408
+
+### 3.7.2
+- Fix where clauses in linq statements fixes #409
+
 ### 3.7.1
 - Fix conversion bug #407
 
