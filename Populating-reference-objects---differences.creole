@@ -47,3 +47,5 @@ Invalid column name 'User__UserRoleId'.
 and db.Fetch<Client>... get proper amount of objects and populates reference objects.
 
 Why? What am I doing wrong?
+
+I'm sorry for fomatting, but I can't make it look friendly:(.
