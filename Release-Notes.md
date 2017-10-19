@@ -1,3 +1,7 @@
+### 3.9.0
+- Add async methods for First, FirstOrDefault, Single and SingleOrDefault. fixes #406
+- Update System.Data.SqlClient to 4.4.0. fixes #425
+
 ### 3.8.0
 - Add Distinct Async #400
 - Support where statements in VB.net #408
