@@ -1,3 +1,6 @@
+### 3.9.1
+- Fix issue when combining a linq where with a sql string where. fixes #428
+
 ### 3.9.0
 - Add async methods for First, FirstOrDefault, Single and SingleOrDefault. fixes #406
 - Update System.Data.SqlClient to 4.4.0. fixes #425
