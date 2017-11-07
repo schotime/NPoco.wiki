@@ -1,3 +1,6 @@
+### 3.9.2
+- Fix SqlBuilder with multiple clauses
+
 ### 3.9.1
 - Fix issue when combining a linq where with a sql string where. fixes #428
 
