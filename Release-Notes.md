@@ -1,3 +1,6 @@
+### 3.9.3
+- Allow chained where clauses in linq provider. fixes #447
+
 ### 3.9.2
 - Fix SqlBuilder with multiple clauses
 
