@@ -1,6 +1,6 @@
 ### Fluent Mappings
 
-To a mapping for a class you can inherit from `Map<T>` where `T` is the class you are mapping for.
+To create a mapping for a class you can inherit from `Map<T>` where `T` is the class you are mapping for.
 
 ```csharp
 public class UserMapping : Map<User>
@@ -18,7 +18,7 @@ public class UserMapping : Map<User>
 }
 ```
 
-Mappings can also inherit from `Mappings` and specify all mappings in once class using the `For<>` method.
+Mappings can also inherit from `Mappings` and specify all mappings in one class using the `For<>` method.
 ```csharp
 public class OurMappings : Mappings
 {
