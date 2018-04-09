@@ -9,7 +9,9 @@ db.Query<User>().Where(x => x.Name == "Bob")
                            .OrderBy(x => x.UserId)
                            .Limit(10, 10)
                            .ToList();
+
 ```
+Visual Studio users:  You must have a project reference for System.Data.Linq in order to get Intellisense prompts for the field names when you type x. (using the projection variable) !
 
 The LINQ keywords that are available are: 
 - ProjectTo
