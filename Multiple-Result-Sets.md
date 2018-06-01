@@ -9,3 +9,9 @@ var users = data.Item1;
 var addresses = data.Item2;
 ```
 
+This can be further simplified using C# 7 syntax for deconstructing tuples:
+
+```csharp
+IDatabase db = new Database("connStringName");
+var (users, addresses) = db.FetchMultiple<User, Address>("select * from users;select * from addresses;");
+```
