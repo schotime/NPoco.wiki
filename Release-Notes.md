@@ -1,3 +1,10 @@
+### 4.0.0 alphas
+- Add support for .netstandard 2.0
+- Update fastJSON to 2.1.34
+
+### 3.9.4
+- Add support for nested dictionary mapping
+
 ### 3.9.3
 - Allow chained where clauses in linq provider. fixes #447
 
