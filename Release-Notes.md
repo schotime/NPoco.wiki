@@ -1,6 +1,9 @@
 ### 4.0.0 alphas
 - Add support for .netstandard 2.0
 - Update fastJSON to 2.1.34
+- Add new IAsyncDatabase interface
+- Add new Async methods
+- Add UpdateBatch and UpdateBatchAsync
 
 ### 3.9.4
 - Add support for nested dictionary mapping
