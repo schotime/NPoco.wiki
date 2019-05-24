@@ -1,9 +1,20 @@
-### 4.0.0 alphas
+### 4.0.0
 - Add support for .netstandard 2.0
 - Update fastJSON to 2.1.34
 - Add new IAsyncDatabase interface
 - Add new Async methods
 - Add UpdateBatch and UpdateBatchAsync
+- Allow AnsiString value to be null fixes #539
+- Add comments for SqlBuilder.AddClause method
+- Add INeedDatabase interface for query providers so extension methods can be done
+- Fix bug where hooks weren't getting called for async inserts
+- Update SqlBuilder to ReuseParameters if required
+- Add support for Trim(), TrimStart() and TrimEnd()
+- Rename Sql Where overloads to WhereSql to avoid intellisense conflicts
+- Throw error if setting AutoIncrement to true when PrimaryKey is a composite key
+- Fixed exception when assigning value to a nullable primary key #404
+- Escape Firebird identifiers using double quotes
+- Add validation for page and itemsPerPage variables #456
 
 ### 3.9.4
 - Add support for nested dictionary mapping
