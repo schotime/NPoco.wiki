@@ -1,4 +1,4 @@
-### 4.0.0
+### 4.0.1
 - Add support for .netstandard 2.0
 - Update fastJSON to 2.1.34
 - Add new IAsyncDatabase interface
