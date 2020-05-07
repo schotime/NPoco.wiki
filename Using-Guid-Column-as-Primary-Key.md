@@ -1,5 +1,3 @@
-# Using Guid Column as Primary Key
-
 * Property type should be System.Guid
   * ```public Guid UserId { get; set; }```
 * AutoIncrement should be set to true
