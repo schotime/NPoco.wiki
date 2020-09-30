@@ -1,3 +1,15 @@
+### 5.0.0-alpha3
+- Infer the Include property based on the generic type parameter for one-to-one and foreign references
+- Adding BulkCopyTimeout parameter to BulkInsert #563
+- Add Linq support for DateTime.Year etc #484
+- Fix parameter escaping for MySql as per #492
+- Add concurrency checking to deletes #567
+- Ability to use Tuples as parameters using the @item1, @Item2 etc names
+- Add ValueTupleMapper #358 from @asztal
+- Refactor IAsyncDatabase instances and implement BulkInsertAsync
+- Add transient error retry hooks for SQL Server
+- Initial v5 supporting only netstandard 2.0 with proper async
+
 ### 4.0.1
 - Add support for .netstandard 2.0
 - Update fastJSON to 2.1.34
