@@ -20,6 +20,12 @@
 - Add transient error retry hooks for SQL Server
 - Initial v5 supporting only netstandard 2.0 with proper async
 
+### 4.0.3
+- Add missing where expression to First method #598
+
+### 4.0.2
+- Add support for KeepIdentity in Bulk Insert
+
 ### 4.0.1
 - Add support for .netstandard 2.0
 - Update fastJSON to 2.1.34
