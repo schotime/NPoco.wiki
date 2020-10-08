@@ -1,4 +1,14 @@
-### 5.0.0-alpha3
+### 5.0.0-alpha8
+- Add ability to have multi parameter less constructors and default values will be provided to initialise #602
+- Add missing where expression to First method #598
+- Create netstandard2.1 targets
+- Fix async and parent child mappings #569
+- Implement FetchMultipleAsync and change to using ValueTuples #460
+- Support private properties #414
+- Implement SaveAsync methods #415
+- Map strings to Guids automatically
+- Fix custom mapper being called twice #439
+- Use aliases for queries if they exist #557
 - Infer the Include property based on the generic type parameter for one-to-one and foreign references
 - Adding BulkCopyTimeout parameter to BulkInsert #563
 - Add Linq support for DateTime.Year etc #484
