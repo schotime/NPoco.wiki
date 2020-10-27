@@ -4,7 +4,7 @@ Native tuples are supported as of v5.
 Here is an example of how to use them.
 
 ```cs
-var (foo, bar) = Database.Single<(string, string)>(@"select 'foo', 'bar'");
+var (foo, bar) = db.Single<(string, string)>(@"select 'foo', 'bar'");
 
 Assert.AreEqual(foo, "foo");
 Assert.AreEqual(bar, "bar");
@@ -13,7 +13,7 @@ Assert.AreEqual(bar, "bar");
 You can also do nested tuples as per below.
 
 ```cs
-var data = Database.Single<((string foo, int i) first, (string bar, int j) second)>(@"select 'foo', 5, 'bar', 6");
+var data = db.Single<((string foo, int i) first, (string bar, int j) second)>(@"select 'foo', 5, 'bar', 6");
 
 Assert.AreEqual(data.first.foo, "foo");
 Assert.AreEqual(data.first.i, 5);
