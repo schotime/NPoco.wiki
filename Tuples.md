@@ -21,5 +21,12 @@ Assert.AreEqual(data.second.bar, "bar");
 Assert.AreEqual(data.second.j,  6);
 ```
 
+Using tuples for parameters is also supported as below.
+
+```cs
+var record = (2, "Timmy", 5);
+db.Execute("update kids set name = @Item2, age = @Item3 where id = @Item1", record);
+```
+
 Here is the original issue. Thanks to @asztal for the slick contribution.  
 [https://github.com/schotime/NPoco/issues/358](https://github.com/schotime/NPoco/issues/358)
