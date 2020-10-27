@@ -1,5 +1,3 @@
-### POCO Constructors
-
 From version 5, class/records with non parameterless constructors will be supported.
 
 However unlike other libraries, the constructor parameters are filled with default values, eg null, 0 etc. and then mapping occurs as per usual.
