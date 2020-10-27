@@ -1,6 +1,13 @@
 To create a `Database` instance targeting Postgres use
+
+**Note:** .NET Core / 5 requires the 3rd parameter to be used in the constructor as below.
+```cs
+new Database("host=localhost;user id=postgres;password=password;database=mydb", DatabaseType.PostgreSQL, Npgsql.NpgsqlFactory.Instance);
+```
+
+The following can only be used with NPoco < 5 on .NET Framework
 ``` csharp
-new Database("host=localhost;user id=postgres;password=password;database=mydb", DatabaseType.PostgreSQL)
+new Database("host=localhost;user id=postgres;password=password;database=mydb", DatabaseType.PostgreSQL);
 ```
 
 You need to install npgsql v2.x (from nuget or manually) and add the following to your app.config/web.config.
