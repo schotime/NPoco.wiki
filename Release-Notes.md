@@ -1,4 +1,8 @@
-### 5.0.0-alpha8
+### 5.0.0
+- Add exact column name matching which doesn't remove underscores to match column names #351
+- Adds SQL Server command formatting for easy copy & paste #429
+- Escape table name for sql bulk copy #451
+- Use MemberInfoKey in BulkInsert to support complex properties #609
 - Add ability to have multi parameter less constructors and default values will be provided to initialise #602
 - Add missing where expression to First method #598
 - Create netstandard2.1 targets
