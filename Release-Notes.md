@@ -1,4 +1,5 @@
 ### 5.0.0
+[https://github.com/schotime/NPoco/wiki/Upgrading-to-V5](https://github.com/schotime/NPoco/wiki/Upgrading-to-V5)
 - Add exact column name matching which doesn't remove underscores to match column names #351
 - Adds SQL Server command formatting for easy copy & paste #429
 - Escape table name for sql bulk copy #451
