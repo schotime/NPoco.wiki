@@ -1,6 +1,6 @@
 ### Sql Server
 
-We have made the decision to switch to `Microsoft.Data.SqlClient` as this is a direct replacement for `System.Data.SqlClient`.
+We have made the decision to switch to `Microsoft.Data.SqlClient` as this is a direct replacement for `System.Data.SqlClient`
 
 **Brand new project**
 1. Add `<PackageReference Include="NPoco.SqlServer" Version="5.0.0" />` to your project
