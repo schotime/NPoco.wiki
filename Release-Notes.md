@@ -22,7 +22,7 @@
 - Add ValueTupleMapper #358 from @asztal
 - Refactor IAsyncDatabase instances and implement BulkInsertAsync
 - Add transient error retry hooks for SQL Server
-- Initial v5 supporting only netstandard 2.0 with proper async
+- Implement IAsyncEnumerables
 
 ### 4.0.3
 - Add missing where expression to First method #598
