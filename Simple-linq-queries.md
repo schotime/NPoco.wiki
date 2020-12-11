@@ -33,6 +33,12 @@ var users = db.Query<User>().Where(x => new[] {1,2,3,4}.Contains(x.UserId)).ToLi
 var users = db.Query<User>().Where(x => x.UserId.In(new[] {1,2,3,4})).ToList();
 ```
 
+You can select only part of table columns into anonymous class!
+```csharp
+var users = db.Query<User>().Where(x => x.Name.StartsWith("Bo")).ProjectTo(x => new { x.Id, x.Name }).ToList();
+```
+
+
 There are also a number of string methods that can be used in the where clause. Here are a few examples:
 ```csharp
 var users = db.Query<User>().Where(x => x.Name.StartsWith("Bo")).ToList();
