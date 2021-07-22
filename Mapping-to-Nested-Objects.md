@@ -19,6 +19,8 @@ and the following query:
 
 ```csharp
 IDatabase db = new Database("connStringName");
+
+// How can this work ???
 var users = db.Fetch<User, Address>("select u.UserId, u.Name, u.Street, u.City from Users");
 ```
 
