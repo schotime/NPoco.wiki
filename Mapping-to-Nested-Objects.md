@@ -20,8 +20,8 @@ and the following query:
 ```csharp
 IDatabase db = new Database("connStringName");
 
-// How can this work ???
-var users = db.Fetch<User, Address>("select u.UserId, u.Name, u.Street, u.City from Users");
+// Maps to User objects includes populating Address property
+var users = db.Fetch<User>("select u.UserId, u.Name, u.Street, u.City from Users");
 ```
 
 This will give you a list of `User` objects with the nested class `Address` mapped.
