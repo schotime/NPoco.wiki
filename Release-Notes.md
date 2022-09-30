@@ -1,3 +1,6 @@
+### 5.4.0
+- Add support for Mappers in Linq queries for Where clauses
+
 ### 5.0.0
 [https://github.com/schotime/NPoco/wiki/Upgrading-to-V5](https://github.com/schotime/NPoco/wiki/Upgrading-to-V5)
 - Add exact column name matching which doesn't remove underscores to match column names #351
