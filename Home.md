@@ -18,7 +18,7 @@ using (IDatabase db = new Database("connStringName"))
 
 or alternatively,
 you can call without the **using** statement:
-```
+```csharp
 List<User> users = db.Fetch<User>("select userId, email from users");
 ```
 note: Database does auto close. so if you don't explicitly call `OpenSharedConnection()` , this usage is valid.
