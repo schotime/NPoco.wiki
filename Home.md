@@ -13,7 +13,17 @@ using (IDatabase db = new Database("connStringName"))
 {
     List<User> users = db.Fetch<User>("select userId, email from users");
 }
+
+
+
+// Database does auto close. so if you don't explicitly call `OpenSharedConnection()` , 
+// you can use Fetch() like this, without the **using** statement:
+List<User> users = db.Fetch<User>("select userId, email from users");
+
 ```
+ 
+
+ 
 
 **Note:** `Database` needs to be disposed to close the connection (think of it as your connection object).
 
