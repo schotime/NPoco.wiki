@@ -1,10 +1,18 @@
 ### 6.0.0
+- IAsyncDatabase will now use Async all the way down
 - Async cancellation tokens through out
 - Async Open/Close/BeginTran/AbortTran for netstandard 2.1 & net8
 - NPoco.Abstractions package 
 - Only change data type for rows on their first iteration #684
 - Add changeable default ForceToUtc flag on PocoColumn #655
 - Allow certain types to not participate in IEnumerable expansion #636
+- Add support for DateOnly
+- Wrap WhereSql with brackets
+- Update ValueTupleRowMapper to cache the sql query types also
+- Allow ability to OpenSharedConnection lazily but not auto close
+- Add DisposeAsync
+- Implement AlterStatementHooks
+- Fix format command
 
 ### 5.4.0
 - Add support for Mappers in Linq queries for Where clauses
