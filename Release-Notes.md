@@ -1,3 +1,13 @@
+### 6.2.0
+- Update System.Data.SqlClient
+- Implementation for ToProjectedPage()
+- Add support for running tests against SqlServer
+- Add test for Including ComplexMapping
+- Fix issue with Include not selecting ComplexMapping columns
+- Fix NotSupportedException with empty inline arrays in Contains expressions
+- Add .NET10 target #722
+- Add support for OrderedDictionary
+
 ### 6.0.0
 - IAsyncDatabase will now use Async all the way down
 - Async cancellation tokens through out
